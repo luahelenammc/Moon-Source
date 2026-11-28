@@ -35,7 +35,7 @@ Use the standalone kernel when you want to give an AI only selected Moon Source 
 | [🔗 **Connected Sources**](portables/connected-sources/README.md) | [CONNECTED_SOURCES.md](docs/CONNECTED_SOURCES.md#first-use) | Governed operation over persistent connected sources | [⬇️ Download package (`.zip`)](https://github.com/luahelenammc/Moon-Source/raw/refs/heads/main/downloads/connected-sources.zip) |
 | [🧱 **Moon Source Language**](portables/msl/README.md) | [MOON_SOURCE_LANGUAGE.md](portables/msl/MOON_SOURCE_LANGUAGE.md#first-use) | Governing semantic passage across sources, capabilities, interfaces and surfaces | [⬇️ Download package (`.zip`)](https://github.com/luahelenammc/Moon-Source/raw/refs/heads/main/downloads/moon-source-language.zip) |
 
-The MSL 5.1 package carries the exact canonical body, including its explicit formatting contract; the README is a routing facade.
+The MSL 5.2 package carries the exact canonical body, including its explicit formatting contract; the README is a routing facade.
 
 > 🌱 **First time with Moon Source?** Start with [README.md#first-use](README.md#first-use). Each readable capability surface has a prominent **Start** route into the canonical body's embedded First use section. Every current standalone package contains its self-onboarding canonical body rather than the README facade. The independent AOP compatibility package carries subordinate adapters: Astra **2.1**, GPT-6 Sol/Luna **2.1**, GPT-6.1 Terra **1.1** and Grok Bot **1.0**. Their versions and current calibration are governed by the canonical AOP repository.
 
@@ -104,7 +104,7 @@ Connected Sources remains the structural crown jewel at `docs/CONNECTED_SOURCES.
 - **Want AI to reconstruct what you mean before it acts?** Download **Preflight** (version **2.3**).
 - **Want AI to read what is happening between people, or predict how your message may land without pretending to read minds?** Download **Be My Eyes**.
 - **Need AI to return to current material across sessions or operate over governed connected sources?** Download **Connected Sources** (version **1.2**).
-- **Want the structural grammar?** Download **Moon Source Language** (version **5.1**).
+- **Want the structural grammar?** Download **Moon Source Language** (version **5.2**).
 - **Need configurable execution orchestration across Chat, Work and Codex?** Use the independent [Adaptive Orchestration Protocol repository](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol). The legacy ZIP above remains a verified compatibility copy.
 - **Need a bounded operational execution pattern?** Browse **Operational Devices** and **Operational Reliability**.
 - **Need to metabolize recurring failure?** Browse **Failure to Capability — Failure Foundry**.

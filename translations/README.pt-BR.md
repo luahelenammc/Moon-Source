@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: pt-BR
 source: ../README.md
-source_sha256: dec61b43412ae593c10df1a331cf7b823436f9a111d789d989ebb5ca0f68dfc4
+source_sha256: dd134dd4809e680e3c3e94837b3c1775a53aa1832bbdbc08c4ecf075897adb9b
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -170,6 +170,27 @@ flowchart TB
 Este é um modelo de orientação, não uma ontologia universal de pilhas. Produtos podem combinar ou dividir essas responsabilidades.
 
 Moon Source ajuda a governar o contexto e as responsabilidades ao redor do trabalho com IA: quais fontes são confiáveis, que significado precisa sobreviver, o que pode mudar e o que deve ser verificado. Modelos, harnesses, sistemas de recuperação, conectores e ferramentas existentes fornecem o processamento e as ações autorizadas. Moon Source não substitui essas camadas nem funciona como motor RAG ou runtime de agentes.
+
+## Escolha a superfície adequada à tarefa
+
+Moon Source separa a fonte do sentido da forma como ela é apresentada. Comece pela tarefa e pelos campos que precisam continuar verdadeiros; depois escolha a superfície mais simples capaz de carregá-los.
+
+Use Markdown para leitura canônica e como fallback textual durável; tabelas ou diagramas para comparação e estrutura; documentos para registros compartilháveis; e páginas web apenas quando uma interação real justificar. Visuais nativos de chat, raciocínio visual, geração de imagens e uso do computador são capacidades distintas. Um artefato não se torna autoritativo nem interativo só por ser visual.
+
+A mesma fonte pode assumir formas diferentes sem perder evidências, incerteza, links de origem ou limites. Se a superfície não comporta um recurso, declare a limitação e mantenha uma rota textual acessível. Veja o [guia de projeção visual](../docs/CONVERSATION_NATIVE_VISUAL_EXPLANATION.md) e o [MSL 5.2](../portables/msl/MOON_SOURCE_LANGUAGE.md).
+
+```mermaid
+flowchart LR
+    task["Tarefa + campos necessários"]
+    source["Fonte autorizada"]
+    surface["Capacidade da superfície"]
+    form["Forma textual ou visual"]
+    readback["Conferência do resultado"]
+    task <--> source
+    source <--> surface
+    surface <--> form
+    form <--> readback
+```
 
 ## Veja na prática
 

@@ -11,7 +11,7 @@ This directory contains structural method bodies, public reading guides, technic
 | **Organize** | [Lifecycle Workspace Router](LIFECYCLE_WORKSPACE_ROUTER.md), [Procedural Projection](PROCEDURAL_PROJECTION.md), [Credits & Attribution Ops](CREDITS_ATTRIBUTION_OPS.md) | — |
 | **Execute** | [Agentic Continuity](AGENTIC_CONTINUITY.md), [Operational Devices](OPERATIONAL_DEVICES.md), [Operational Reliability](OPERATIONAL_RELIABILITY.md), [Failure Foundry](FAILURE_FOUNDRY.md) | Independent protocol: [Adaptive Orchestration](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) |
 
-These groups do not imply a compulsory pipeline or a new authority structure. [Architecture — Field to Form](../ARCHITECTURE.md) and the [AI Kernel](../MOON_SOURCE_AI_KERNEL.md) are cross-cutting architectural entry points, not additional public capabilities.
+These groups do not imply a compulsory pipeline or a new authority structure. For a source-backed visual explanation or a truthful choice between conversation, static document and actual interaction, use the applied [Visual Semantic Projection and Conversation-native Visual Explanation guide](CONVERSATION_NATIVE_VISUAL_EXPLANATION.md). It is not a new registered capability. [Architecture — Field to Form](../ARCHITECTURE.md) and the [AI Kernel](../MOON_SOURCE_AI_KERNEL.md) are cross-cutting architectural entry points, not additional public capabilities.
 
 ## Read, apply and verify
 

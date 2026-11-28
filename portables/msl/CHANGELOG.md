@@ -1,5 +1,12 @@
 # MSL Changelog
 
+## 5.2 — Visual Semantic Projection
+
+- Adds a source-backed, vendor-neutral visual projection contract for medium selection, semantic fidelity, evidence labels, uncertainty, capability status, textual fallback and render readback.
+- Applies the existing Surface Projection and Field-to-Surface laws; it does not create a new Moon Source capability, renderer, required schema or ChatGPT UI implementation.
+- Adds a synthetic three-medium fixture and standard-library validation tests; no actual Chat or external document renderer is claimed.
+- Synchronizes the MSL 5.2 canonical body, registry, reproducible packages, current documentation and mapped website mirror.
+
 ## 5.1 — Release coherence
 
 - Correctly numbers the already accepted formatting-continuity update under the repository's +0.1-per-material-update rule.

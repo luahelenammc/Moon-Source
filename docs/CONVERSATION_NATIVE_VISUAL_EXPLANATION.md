@@ -2,7 +2,7 @@
 
 **Purpose:** help an AI choose and compose a visually didactic answer when the user needs to **understand** an idea, situation, relationship, comparison or process, not necessarily to operate a tool. The response is the illustration. Interaction is an optional extension, not its organizing center.
 
-**Status:** public applied design guide within Moon Source's existing architecture. It is not a seventeenth registered capability, a standalone portable, an HTML framework, a renderer, an image-generation engine or evidence of universal platform support. The [AI Kernel](../MOON_SOURCE_AI_KERNEL.md) routes to this guide when useful. [Operational Devices](OPERATIONAL_DEVICES.md) owns real executable device contracts; [Moon Source Language](../portables/msl/MOON_SOURCE_LANGUAGE.md) governs proportional document/packet form; [Adaptive Orchestration](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/ADAPTIVE_ORCHESTRATION_PROTOCOL.md) governs execution surfaces. None of these responsibilities becomes a new runtime merely because the reply is illustrated.
+**Status:** public applied design guide within Moon Source's existing architecture. It is not a seventeenth registered capability, a standalone portable, an HTML framework, a renderer, an image-generation engine or evidence of universal platform support. Its **Visual Semantic Projection (VSP)** profile is a vendor-neutral passage contract and example, not a finalized API or an implementation of any proprietary interface. The [AI Kernel](../MOON_SOURCE_AI_KERNEL.md) routes to this guide when useful. [Operational Devices](OPERATIONAL_DEVICES.md) owns real executable device contracts; [Moon Source Language](../portables/msl/MOON_SOURCE_LANGUAGE.md) governs proportional document/packet form; [Adaptive Orchestration](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/ADAPTIVE_ORCHESTRATION_PROTOCOL.md) governs execution surfaces. None of these responsibilities becomes a new runtime merely because the reply is illustrated.
 
 ## The primary decision: what should become easier to see?
 
@@ -79,6 +79,58 @@ Interaction has its own acceptance checks: genuine behavior, clear inputs, valid
 
 A visual response that the client renders inline and a downloadable HTML document are distinct outcomes. In some compatible surfaces, embedded HTML/JavaScript can also run in a message; this does not mean every large composition, arbitrary script or complete HTML file will render inside every chat. Prove the relevant surface before promising parity.
 
+## Visual Semantic Projection (VSP)
+
+VSP names the semantic contract between a governed source and one or more recipient-facing forms. It keeps the source authoritative while allowing the same validated content to become a conversation-native explanation, a static README, a document, a bounded interactive artifact or a generated image when that medium is actually requested and available.
+
+VSP carries the cognitive intent, authorized source references, labeled semantic blocks, relationships, evidence and uncertainty, chosen visual morphology, target medium, interaction and write boundaries, fallback and readback status. A projection may reorder or simplify for its reader, but it must preserve the facts, source links, labels and uncertainty needed to interpret it. A screenshot or polished layout does not become a source of truth.
+
+### A small illustrative envelope
+
+The fields below are an interoperability example for discussion. They do not establish a stable schema, versioned API or requirement to serialize every ordinary answer.
+
+```json
+{
+  "projection_version": "0.1-example",
+  "intent": "understand",
+  "source_refs": [],
+  "semantic_blocks": [],
+  "presentation": {
+    "morphology": "sequence",
+    "locale": "en",
+    "density": "proportional"
+  },
+  "interactions": [],
+  "exports": ["chat_description", "markdown_diagram", "document_outline"],
+  "boundaries": {
+    "data_class": "public_synthetic",
+    "write_authority": "none",
+    "evidence_status": "explicit",
+    "fallback": "markdown_text"
+  }
+}
+```
+
+Concrete shape should follow the task. Add fields only where the destination, evidence, risk or real consumer needs them. The checked [synthetic fixture](../examples/visual-semantic-projection/README.md) demonstrates three projections and structural checks without claiming that a Chat, document or web renderer ran.
+
+### Medium and capability are separate decisions
+
+| Intended result | Suitable projection | Claim boundary |
+|---|---|---|
+| Explain inside Chat | Native text, labels, comparison, diagram or chart when that client actually renders them | Visual reasoning or the existence of a visual client does not prove that a requested native composition is supported |
+| Orient a repository reader | Markdown, relative assets, accessible alt text, supported Mermaid and links | A README is static; GitHub sanitization is not an interactive app runtime |
+| Deliver a document | Structured headings, tables, diagrams, captions and reading order | A document is not interactive unless a real control exists and was checked |
+| Operate a real control | An actual interactive application with named input, transition, derived output and state/action authority | No fake button, unverified persistence or implied permission |
+| Produce an image | The available image-generation facility when an actual rendered image is requested | A schematic or HTML preview is not a photograph or generated image |
+
+Record a target as available only after the relevant capability is verified. If it is unsupported or unverified, provide the requested meaning in a supported textual fallback and label the limit. Native Chat composition, visual reasoning, image generation, computer use and artifact rendering are distinct capabilities; one does not imply another.
+
+### Render readback
+
+Before delivery, compare the projection with its source: check every important claim and relationship, evidence label, date or unit, uncertainty, reading order, alt text and link. For interactive work, operate each control and inspect its resulting state. A static preview can verify a static artifact; it cannot prove embedded interaction, persistence, native Chat rendering or an external deployment.
+
+Keep static Markdown as the canonical repository form. Route a real web interaction to an actual web surface, and route an image request to the image renderer. This guide borrows observable principles of task-matched composition; it does not reproduce proprietary ChatGPT Intelligent UI internals.
+
 ## Preflight and acceptance
 
 **Preflight (proportional, often silent):** identify the user's actual intent, the source facts, the relationship worth illustrating, the best visual morphology and the minimal degree of interaction. When "HTML" is used loosely, resolve whether the person means visual response, an embedded interactive application or a file. The preference shown by a user-selected positive/negative example should override generic dashboard styling when within the task's constraints.
@@ -103,6 +155,8 @@ A visual response that the client renders inline and a downloadable HTML documen
 When intent is already clear, the model should make this choice without requiring the user to recite a formula.
 
 ## Evidence and provenance
+
+- Visual Semantic Projection is a source-backed, cross-medium extension of this existing applied guide. Its JSON-like envelope is illustrative, its fixture is synthetic, and neither implies external adoption or an actual native renderer.
 
 - [OpenAI · Intelligent UI in ChatGPT](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt): describes matching layout, visuals and interactivity to the user's question; examples include graphics, comparisons, diagrams and interactive experiences. Product-specific availability is time-sensitive.
 - [OpenAI · GPT-6 and Intelligent UI](https://openai.com/index/gpt-6-for-everyone/): source announcement and product context.

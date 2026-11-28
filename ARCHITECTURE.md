@@ -320,7 +320,7 @@ History matters, but history should not quietly govern the present. Active sourc
 
 ## MSL as grammar
 
-Moon Source Language, or MSL, is the structural grammar used by the Moon Source work. MSL 5.1 makes semantic passage explicit while remaining adaptive and Markdown-native. It helps choose form from field pressure while preserving source authority, continuity, provenance, proportionality and active-state hygiene.
+Moon Source Language, or MSL, is the structural grammar used by the Moon Source work. MSL 5.2 makes semantic passage explicit while remaining adaptive and Markdown-native. It helps choose form from field pressure while preserving source authority, continuity, provenance, proportionality and active-state hygiene. Its additive Visual Semantic Projection law also governs how sourced meaning moves into visual forms without assigning those forms source authority or assuming that a renderer exists.
 
 MSL is not the whole architecture. It does not replace source jurisdiction, procedural skills, domain methods, bridges, runtime capacity or public-boundary judgment.
 

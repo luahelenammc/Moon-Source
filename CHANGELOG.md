@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-28 — Moon Source Language 5.2
+
+- Add the source-backed Visual Semantic Projection contract to the existing MSL passage and surface-projection grammar.
+- Preserve the distinction between semantic source, recipient-facing form, actual renderer capability and readback; add synthetic fixture validation without claiming a live renderer.
+- Synchronize the canonical MSL body, registry and distribution packages; mapped website mirror and downstream integrations require their own readback.
+
 ## 2026-11-26 — Operational Reliability: copy-safe transport integrity
 
 - Extend receipt and context-packet reliability to essential evidence locators that must survive surface transfer; preserve privacy, proportionality and independent verification.

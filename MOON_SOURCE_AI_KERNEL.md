@@ -39,7 +39,7 @@ Use each file for the responsibility it actually owns:
 - `docs/CREDITS_ATTRIBUTION_OPS.md` — intellectual-lineage, content-custody and immaterial-asset protection across identity, authorship, canonicality, transformations, permission envelopes, disclosure boundaries, derivatives, attribution and evidence.
 - `docs/PROCEDURAL_PROJECTION.md` — public source/procedure/skill contract, projection, QA and semantic-undercompilation checks.
 - `docs/OPERATIONAL_DEVICES.md` — bounded operational embodiment of a reusable procedure on a concrete execution surface.
-- `docs/CONVERSATION_NATIVE_VISUAL_EXPLANATION.md` — applied visual-first guide: didactic illustration, meaningful icons/color/layouts, optional interaction and truthful rendering limits; not a registered standalone capability.
+- `docs/CONVERSATION_NATIVE_VISUAL_EXPLANATION.md` — applied Visual Semantic Projection and conversation-native explanation guide: select morphology and medium from the cognitive task, preserve source-backed meaning and uncertainty, distinguish renderer capabilities, provide fallback, and read back the actual result. The guide is not a registered standalone capability or renderer.
 - `docs/AGENTIC_CONTINUITY.md` — provider-neutral bounded-agent mandate, verified checkpoints, deterministic coverage, dual-surface receipts, configuration mirrors and notification gates; no autonomous runtime is implied.
 - `docs/OPERATIONAL_RELIABILITY.md` — read-only-first execution discipline, dependency checks, failure domains, ordinary and Context Receipts, and recovery.
 - `docs/FAILURE_FOUNDRY.md` — bounded failure-to-capability loop for recurring or costly operational failure.
@@ -48,7 +48,7 @@ Use each file for the responsibility it actually owns:
 - `docs/SIGNAL_CALIBRATION.md` — bounded qualitative calibration for weak, convergent or ambiguous signals and working inference.
 - `docs/SOURCE_HYGIENE.md` — public corpus-hygiene and bounded Project MRI diagnostic surface.
 - `portables/setup/MOON_SOURCE_SETUP.md` — adaptive personal and project-context router, currently version 3.1.
-- `portables/msl/MOON_SOURCE_LANGUAGE.md` — current public structural grammar for semantic passage and materialization. MSL is currently 5.1.
+- `portables/msl/MOON_SOURCE_LANGUAGE.md` — current public structural grammar for semantic passage and materialization. MSL is currently 5.2, including its additive visual projection law.
 - [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/ADAPTIVE_ORCHESTRATION_PROTOCOL.md) — current Adaptive Orchestration 6.5 surface-neutral, delegation-first protocol: preserve the current competent control root, separate control root from execution harness and root model, use heterogeneous root/child topology when useful, and close through Control-Root Postflight; the named Chat–Work Loop Profile remains available while product/subagent details stay date-sensitive.
 - `registry/PUBLIC_CAPABILITIES.md` — human-readable unified public capability identities, roles, versions, status and standalone-distribution routes.
 - `registry/public-capabilities.json` — machine-readable one-record-per-capability registry; standalone distribution is nested metadata and does not create a second semantic inventory.
