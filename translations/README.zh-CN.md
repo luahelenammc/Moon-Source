@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: zh-CN
 source: ../README.md
-source_sha256: dec61b43412ae593c10df1a331cf7b823436f9a111d789d989ebb5ca0f68dfc4
+source_sha256: dd134dd4809e680e3c3e94837b3c1775a53aa1832bbdbc08c4ecf075897adb9b
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -170,6 +170,27 @@ flowchart TB
 这是一个定位模型，不是普遍适用的技术栈本体论。产品可能会合并或拆分这些职责。
 
 Moon Source 负责治理 AI 工作中的上下文与职责：哪些来源可信、哪些意义必须保留、哪些内容可以修改，以及哪些结果需要核验。现有模型、执行环境、检索系统、连接器和工具负责真正的计算与获授权的操作。Moon Source 不会取代这些层，也不是 RAG 引擎或代理运行时。
+
+## 选择适合任务的呈现表面
+
+Moon Source 将意义来源与呈现方式分开。先确定任务以及必须保持准确的字段，再选择能够承载它们的最轻量表面。
+
+使用 Markdown 进行规范阅读并作为持久的文本备用；用表格或图示进行比较和呈现结构；用文档形成可分享的记录；只有在确有交互需要时才选择网页。聊天原生视觉呈现、视觉推理、图像生成和计算机操作是不同的能力。视觉产物本身并不因此具有权威性或交互性。
+
+同一来源可以转换为不同形式，同时保留证据、不确定性、来源链接和边界。如果目标表面不支持某项功能，应明确限制并保留可访问的文本路径。参见[视觉投影指南](../docs/CONVERSATION_NATIVE_VISUAL_EXPLANATION.md)和[MSL 5.2](../portables/msl/MOON_SOURCE_LANGUAGE.md)。
+
+```mermaid
+flowchart LR
+    task["任务与必需字段"]
+    source["获准来源"]
+    surface["表面能力"]
+    form["文本或视觉形式"]
+    readback["结果核验"]
+    task <--> source
+    source <--> surface
+    surface <--> form
+    form <--> readback
+```
 
 ## 看看实际例子
 

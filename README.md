@@ -161,6 +161,27 @@ This is an orientation model, not a universal stack ontology. Products may combi
 
 Moon Source helps govern context and responsibilities around AI work: which sources can be trusted, what meaning must carry forward, what may change and what must be verified. Existing models, harnesses, retrieval systems, connectors and tools provide actual computation and authorized actions. Moon Source does not replace those layers or act as a RAG engine or agent runtime.
 
+## Choose the surface that fits the task
+
+Moon Source separates the source of meaning from the way it is shown. Start with the task and the fields that must remain true, then choose the lightest surface that can carry them.
+
+Use Markdown for canonical reading and a durable text fallback; a table or diagram for comparison and structure; a document for a shareable record; and a web page only when real interaction earns it. Native chat visuals, visual reasoning, image generation and computer use are distinct capabilities. A visual artifact does not become authoritative or interactive just because it is visual.
+
+The same source can travel into different forms while evidence, uncertainty, source links and boundaries remain attached. When a surface cannot support a feature, name the limit and keep an accessible text route. See the [visual projection guide](docs/CONVERSATION_NATIVE_VISUAL_EXPLANATION.md) and [MSL 5.2](portables/msl/MOON_SOURCE_LANGUAGE.md).
+
+```mermaid
+flowchart LR
+    task["Task + required fields"]
+    source["Authorized source"]
+    surface["Surface capability"]
+    form["Text or visual form"]
+    readback["Readback"]
+    task <--> source
+    source <--> surface
+    surface <--> form
+    form <--> readback
+```
+
 ## See it in practice
 
 These examples make the public material easier to inspect. Synthetic and fictional examples show a bounded illustration, not a report of adoption or measured results.
