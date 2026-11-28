@@ -19,6 +19,10 @@ Adaptive Orchestration Protocol now has an **independent canonical repository** 
 
 The dated AOP 6.4 references in the historical release notes below remain accurate as *snapshots of their corresponding dates*, not current-version declarations. Follow the independent repository for release notes, adapters, package integrity and skill-projection state. Website mirrors and native skill installations require separate readback; a repository update alone does not prove either is active.
 
+## MSL 5.2 release — 2026-11-28
+
+MSL 5.2 is an additive release of the existing Surface Projection and semantic-passage laws. It formalizes a source-backed route from one semantic field to conversation, Markdown, document, image or interactive projections; requires explicit capability status, evidence and uncertainty preservation, fallback and render readback; and supplies a synthetic structural fixture. It does not define a universal renderer, finalized schema, proprietary ChatGPT implementation or new Moon Source capability. The current MSL ZIPs and website mirror are synchronized separately; a repository candidate alone does not prove the mirror or native skill installation.
+
 ## Sol 6.2 full differential / Sol-Luna 2.1 — 2026-11-18
 
 - Advanced **Sol/Luna 2.0 → 2.1**, retaining its single canonical adapter but adding exact released Sol 6.0/6.1/6.2 internal microadapters. Sol 6.2 is a conditional general Work/Codex/API candidate; Luna bounded bulk, Terra visual-computer work, Astra frontier and Moon's model/root preferences are preserved.
@@ -44,8 +48,8 @@ Source evidence is tiered: OpenAI's dated release and usage guidance; independen
 ## Current baseline
 
 - Public architecture baseline: 2026-08-16; additive capability and operational updates continued through 2026-09-27; Chat–Work tri-surface routing advanced to V4 on 2026-09-06, through the 5.x strategy/adaptation line, to delegation-first 6.0 and then surface-neutral control-root 6.1 on 2026-09-24.
-- Current structural grammar: Moon Source Language, version 5.1.
-- Current Moon Source standalone distributions: Setup 3.1, Preflight 2.4, Be My Eyes 1.0-public, Connected Sources 1.2 and Moon Source Language 5.1. Adaptive Orchestration Protocol 6.4 and its four subordinate adapters are versioned in their independent repository and are not in the Moon Source registry.
+- Current structural grammar: Moon Source Language, version 5.2 (additive Visual Semantic Projection contract).
+- Current Moon Source standalone distributions: Setup 3.1, Preflight 2.4, Be My Eyes 1.0-public, Connected Sources 1.2 and Moon Source Language 5.2. Adaptive Orchestration Protocol 6.4 and its four subordinate adapters are versioned in their independent repository and are not in the Moon Source registry.
 - All sixteen Moon Source public capabilities are tracked once in `registry/public-capabilities.json` schema 2.0 and `registry/PUBLIC_CAPABILITIES.md`; standalone distributions are a filtered view of that unified registry, while Lifecycle Workspace Router is a repository-only capability with its own independent version. AOP is maintained independently and linked by reference.
 - Credits & Attribution Ops, Lifecycle Workspace Router, Operational Devices, Operational Reliability, Failure Foundry, Source Operations, Source Hygiene, Signal Calibration and Procedural Projection are repository-only capabilities. Connected Sources is the structural crown jewel at `docs/CONNECTED_SOURCES.md` and remains independently distributable.
 - Browser Console Device is an experimental bounded reference implementation outside the current portable family.

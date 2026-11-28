@@ -44,7 +44,7 @@ Canonical path: portables/setup/MOON_SOURCE_SETUP.md
 Registry title: Moon Source Language
 Summary title: Moon Source Language
 Surface title: Moon Source Language — Moon Source portable
-Version: 5.1
+Version: 5.2
 Distribution: standalone
 Canonical path: portables/msl/MOON_SOURCE_LANGUAGE.md
 ```

@@ -13,7 +13,7 @@ This skill projects the public Moon Source method into an executable entry point
 
 Use the object, intended destination, jurisdiction, provenance and audience. Infer what the context supports, ask only material questions, and mark missing evidence.
 
-Reconstruct meaning and authority first; select the smallest MSL structure that preserves distinctions, provenance and continuity; carry exclusions and unresolved uncertainty; verify that rendering has not altered substance. Apply the branches and guardrails in the canonical reference rather than treating this concise router as the full method.
+Reconstruct meaning and authority first; select the smallest MSL structure that preserves distinctions, provenance and continuity; carry exclusions and unresolved uncertainty. When a visual form helps, use the source-backed Visual Semantic Projection profile to select morphology and medium, state renderer capability and fallback, preserve evidence and authority, and read back the rendered result. A visual-reasoning tool, static artifact or example does not prove native rendering, interaction or persistence. Apply the branches and guardrails in the canonical reference rather than treating this concise router as the full method.
 
 ## Output and safeguards
 

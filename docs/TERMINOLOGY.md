@@ -24,7 +24,8 @@ Internal names are useful for continuity, but a public reader should be able to 
 | Source hygiene | Maintenance of active truth, freshness, duplication, contradiction and archive boundaries | Not a claim of perfect automation |
 | Signal calibration | Using incomplete or ambiguous cues proportionally without promoting them to fact or discarding them because certainty is unavailable | Not proof of motive, diagnosis or causality |
 | Working inference | The current best-supported interpretation kept explicitly distinct from established fact | Not a public claim or a substitute for domain evidence standards |
-| MSL | Structural/context grammar for governed semantic passage | Current public version is 5.1 |
+| MSL | Structural/context grammar for governed semantic passage | Current public version is 5.2 |
+| Visual Semantic Projection (VSP) | Source-backed passage of semantic content into a recipient-facing visual form | A representation; not a new authority, renderer or proof of interaction |
 | Runtime | Callable operating layer | Use only where real executable capacity is evidenced |
 | Public surface | Human-facing portal or distribution layer | Does not replace the source |
 | Archive | Preserved historical material | Historical does not mean current |

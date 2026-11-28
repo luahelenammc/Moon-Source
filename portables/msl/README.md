@@ -20,7 +20,7 @@
 
 ## What it does
 
-MSL 5.1 helps identify the field, locate the sovereign source/body, choose a proportionate form, define the passage contract and read back what the recipient is likely to infer. It also carries the explicit formatting contract established by the 5.x postflight: Markdown-native by default, no ornamental fences, object dissolving, proportional tables and clean raw readability.
+MSL 5.2 helps identify the field, locate the sovereign source/body, choose a proportionate form, define the passage contract and read back what the recipient is likely to infer. It also governs source-backed visual projections: choose a medium and morphology from the task, preserve evidence and uncertainty, state capability and fallback, and verify the rendered result. Markdown remains the canonical default; no ornamental fences, object dissolving, proportional tables and clean raw readability still apply.
 
 ## What it does not do
 
@@ -32,7 +32,7 @@ MSL is not executable code, a runtime, a connector, a universal ontology, a prod
 
 ## Current identity
 
-- **Version:** 5.1
+- **Version:** 5.2
 - **Status:** current · supported standalone distribution
 - **Canonical body:** [`MOON_SOURCE_LANGUAGE.md`](MOON_SOURCE_LANGUAGE.md)
 - **Previous lineage:** MSL 5.0, MSL 4.4 and MSL 4.3 remain recoverable through repository history

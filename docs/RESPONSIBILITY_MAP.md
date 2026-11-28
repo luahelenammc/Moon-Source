@@ -2,7 +2,7 @@
 
 The following objects can work together, but they do not perform the same job.
 
-**MSL profile:** 5.1-compatible Markdown-native mapping surface; responsibility, authority and boundaries remain explicit.
+**MSL profile:** 5.2-compatible Markdown-native mapping surface; responsibility, authority and boundaries remain explicit.
 
 | Object | Public reading | Primary responsibility | It is not |
 |---|---|---|---|
@@ -28,6 +28,7 @@ The following objects can work together, but they do not perform the same job.
 | Protocol | Repeatable operating rule | Set conditions, sequence, boundaries and acceptance | A runtime implementation |
 | Runtime | Callable operating capacity | Execute a bounded operation and return observable state or receipts | A synonym for documentation |
 | Public surface | Human-facing entry point | Explain, distribute or route public material | The semantic source of truth |
+| Semantic projection | Recipient-facing representation derived from a source | Preserve source references, relationships, labels, evidence and uncertainty in a chosen medium | A new source of truth, renderer, grant of authority or proof that interaction ran |
 | Archive / legacy | Preserved history | Retain prior states without governing the present | The current active source |
 | MSL | Structural/context grammar for governed semantic passage | Choose proportionate form and preserve passage laws | Executable code, a runtime or a universal ontology |
 

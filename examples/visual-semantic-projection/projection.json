@@ -1,0 +1,93 @@
+{
+  "projection_version": "0.1-example",
+  "intent": "understand",
+  "semantic_summary": "Synthetic workflow: inspect, then explain. No renderer ran.",
+  "source_refs": [
+    {
+      "id": "fixture-source",
+      "locator": "source.md",
+      "kind": "synthetic"
+    }
+  ],
+  "semantic_blocks": [
+    {
+      "id": "workflow-sequence",
+      "kind": "sequence",
+      "label": "Ordered stages",
+      "text": "Inspect, then explain.",
+      "evidence_label": "Synthetic source",
+      "source_refs": [
+        "fixture-source"
+      ]
+    },
+    {
+      "id": "renderer-limit",
+      "kind": "boundary",
+      "label": "Renderer status",
+      "text": "This fixture describes projection plans only; no Chat, Markdown or document renderer ran.",
+      "evidence_label": "Explicit limitation",
+      "source_refs": [
+        "fixture-source"
+      ]
+    }
+  ],
+  "presentation": {
+    "morphology": "sequence",
+    "locale": "en",
+    "density": "proportional",
+    "accessibility": {
+      "labels_present": true,
+      "color_is_not_sole_signal": true
+    }
+  },
+  "interactions": [],
+  "exports": [
+    "chat_description",
+    "markdown_diagram",
+    "document_outline"
+  ],
+  "boundaries": {
+    "data_class": "public_synthetic",
+    "write_authority": "none",
+    "evidence_status": "explicit",
+    "fallback": "markdown_text"
+  },
+  "surface_projections": [
+    {
+      "target": "chat_description",
+      "availability": "unverified",
+      "morphology": "labeled sequence",
+      "semantic_block_ids": [
+        "workflow-sequence",
+        "renderer-limit"
+      ],
+      "projection_outline": "A short labeled sequence followed by a rendering-limit note.",
+      "text_fallback": "Synthetic workflow: inspect, then explain. No renderer ran.",
+      "rendered": false
+    },
+    {
+      "target": "markdown_diagram",
+      "availability": "not_rendered",
+      "morphology": "Markdown prose plus Mermaid sequence",
+      "semantic_block_ids": [
+        "workflow-sequence",
+        "renderer-limit"
+      ],
+      "projection_outline": "A static Mermaid flow with the source and synthetic status identified.",
+      "text_fallback": "Synthetic workflow: inspect, then explain. No renderer ran.",
+      "rendered": false
+    },
+    {
+      "target": "document_outline",
+      "availability": "not_rendered",
+      "morphology": "Heading and ordered list",
+      "semantic_block_ids": [
+        "workflow-sequence",
+        "renderer-limit"
+      ],
+      "projection_outline": "A document-ready heading, two ordered stages and a limitation note.",
+      "text_fallback": "Synthetic workflow: inspect, then explain. No renderer ran.",
+      "rendered": false
+    }
+  ]
+}

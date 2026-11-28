@@ -38,6 +38,8 @@ def local_validation_steps() -> list[tuple[str, list[str]]]:
             "public capability registry tests",
             python_script("test_validate_public_capabilities.py"),
         ),
+        ("visual semantic projection fixture", python_script("validate_visual_semantic_projection.py")),
+        ("visual semantic projection tests", python_script("test_visual_semantic_projection.py")),
         ("external AOP compatibility projections", python_script("check_aop_compatibility.py")),
         ("agentic checkpoint fixture", python_script("validate_agentic_checkpoint.py")),
         ("AI Kernel package", python_script("check_kernel_package.py")),
