@@ -8,6 +8,10 @@
 
 Moon Source is a public reference architecture for deciding which context AI should use, which source governs, what may change, and how useful context stays legible over time. This repository is its canonical public body.
 
+## Sister projects
+
+Part of a family of four independent public architectures: [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (applied domain systems) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (execution orchestration) · [PRISMA](https://github.com/luahelenammc/PRISMA) (adaptive perspectives and personas). [Explore the sister projects and how they relate to Moon Source](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
+
 ## How Moon Source works
 
 **The concept:** each protocol or method defines a responsibility, such as understanding a request, choosing authoritative sources, preserving continuity or checking an outcome. Modules can be used selectively; you do not need to load the entire repository.

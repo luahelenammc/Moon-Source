@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: zh-CN
 source: ../README.md
-source_sha256: dd134dd4809e680e3c3e94837b3c1775a53aa1832bbdbc08c4ecf075897adb9b
+source_sha256: c7b0dafbaf234120f214cf20ba6f6096716a86d192b6afc97f91b509ecb28ec9
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -17,6 +17,10 @@ contract: ../docs/README_TRANSLATIONS.md
 **Moon Source 是一套模块化协议与方法，让 AI 更有条理地管理上下文、保持连续性并核验结果。它不是应用程序，也不是 AI 模型。**
 
 Moon Source 是一套公开参考架构，用于决定 AI 应使用哪些上下文、哪个来源具有管辖权、哪些内容可以更改，以及如何让有用的上下文长期保持清晰可读。本仓库是其规范的公开主体。
+
+## 姊妹项目
+
+这是四个独立公开架构组成的系列之一： [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (应用领域系统) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (执行编排) · [PRISMA](https://github.com/luahelenammc/PRISMA) (自适应视角与角色模拟). [了解姊妹项目及其与 Moon Source 的关系](../ECOSYSTEM.md). 各项目均可独立使用；这些是可选的方法桥梁，并非依赖关系。
 
 ## Moon Source 如何发挥作用
 

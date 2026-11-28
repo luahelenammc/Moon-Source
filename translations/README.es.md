@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: es
 source: ../README.md
-source_sha256: dd134dd4809e680e3c3e94837b3c1775a53aa1832bbdbc08c4ecf075897adb9b
+source_sha256: c7b0dafbaf234120f214cf20ba6f6096716a86d192b6afc97f91b509ecb28ec9
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -17,6 +17,10 @@ Esta es una traducción completa del README canónico en inglés. Es un espejo d
 **Protocolos y métodos modulares para que la IA trabaje con contexto, continuidad y verificaciones más claros. Moon Source no es una aplicación ni un modelo de IA.**
 
 Moon Source es una arquitectura pública de referencia para decidir qué contexto debe usar la IA, qué fuente tiene autoridad, qué puede cambiar y cómo mantener legible el contexto útil a lo largo del tiempo. Este repositorio es su cuerpo público canónico.
+
+## Proyectos hermanos
+
+Parte de una familia de cuatro arquitecturas públicas independientes: [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (sistemas de dominio aplicados) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (orquestación de la ejecución) · [PRISMA](https://github.com/luahelenammc/PRISMA) (perspectivas y personas adaptativas). [Explora los proyectos hermanos y su relación con Moon Source](../ECOSYSTEM.md). Cada proyecto se puede usar de forma independiente; son puentes metodológicos opcionales, no dependencias.
 
 ## Cómo funciona Moon Source
 
