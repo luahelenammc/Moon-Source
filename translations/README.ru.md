@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: ru
 source: ../README.md
-source_sha256: dd134dd4809e680e3c3e94837b3c1775a53aa1832bbdbc08c4ecf075897adb9b
+source_sha256: c7b0dafbaf234120f214cf20ba6f6096716a86d192b6afc97f91b509ecb28ec9
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -17,6 +17,10 @@ contract: ../docs/README_TRANSLATIONS.md
 **Модульные протоколы и методы, помогающие ИИ работать с более ясным контекстом, непрерывностью и проверкой результатов. Moon Source не является приложением или моделью ИИ.**
 
 Moon Source — открытая эталонная архитектура, помогающая определить, какой контекст должен использовать ИИ, какой источник имеет полномочия, что можно менять и как сохранять полезный контекст понятным и актуальным. Этот репозиторий — ее канонический публичный корпус.
+
+## Родственные проекты
+
+Часть семейства из четырёх независимых открытых архитектур: [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (прикладные системы предметных областей) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (оркестрация исполнения) · [PRISMA](https://github.com/luahelenammc/PRISMA) (адаптивные перспективы и персоны). [Узнайте о родственных проектах и их связи с Moon Source](../ECOSYSTEM.md). Каждый проект можно использовать самостоятельно; это необязательные методологические связи, а не зависимости.
 
 ## Как работает Moon Source
 
