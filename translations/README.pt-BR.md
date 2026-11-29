@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: pt-BR
 source: ../README.md
-source_sha256: 265295f8f9ba35ff048810189fbc795f986f83af676645ffab7c0cb9d5e1d05a
+source_sha256: 3a603bdd01c105588b26f716275e6767d89af17c4574e4c7a26e98c899e54920
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -18,9 +18,16 @@ Esta é uma tradução completa do README canônico em inglês. É um espelho de
 
 Moon Source é uma arquitetura pública de referência para decidir qual contexto a IA deve usar, qual fonte governa, o que pode mudar e como manter o contexto útil legível ao longo do tempo. Este repositório é seu corpo público canônico.
 
-## Projetos irmãos
+## 🌌 O ecossistema de IA Moon
 
-Parte de uma família de quatro arquiteturas públicas independentes: [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (sistemas de domínio aplicados) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (orquestração da execução) · [PRISMA](https://github.com/luahelenammc/PRISMA) (perspectivas e personas adaptativas). [Explore os projetos irmãos e sua relação com Moon Source](../ECOSYSTEM.md). Cada projeto pode ser usado de forma independente; são pontes opcionais de método, não dependências.
+Quatro arquiteturas públicas independentes, com funções complementares. Siga a que corresponde à sua tarefa; combine-as quando fizer sentido, sem transformá-las em uma pilha obrigatória.
+
+- 🌙 **[Moon Source](https://github.com/luahelenammc/Moon-Source)** — contexto, autoridade das fontes e continuidade. **← Você está aqui**
+- 🧭 **[Moon Cortex](https://github.com/luahelenammc/Moon-Cortex)** — sistemas aplicados para necessidades de domínios concretos.
+- ⚙️ **[AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol)** — orquestração agnóstica a modelos, ferramentas e superfícies de execução disponíveis.
+- 🔮 **[PRISMA](https://github.com/luahelenammc/PRISMA)** — reconstrução documental e exploração de perspectivas e personas claramente identificadas.
+
+[Veja como as quatro se relacionam](../ECOSYSTEM.md).
 
 <!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
 **Chegou agora ao ecossistema de IA Moon?** Use o [Bootstrap de Configuração Personalizada de IA](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md) para conhecer as quatro arquiteturas e receber recomendações baseadas no contexto realmente disponível sobre você.
