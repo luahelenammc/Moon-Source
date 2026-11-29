@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: pt-BR
 source: ../README.md
-source_sha256: c7b0dafbaf234120f214cf20ba6f6096716a86d192b6afc97f91b509ecb28ec9
+source_sha256: 265295f8f9ba35ff048810189fbc795f986f83af676645ffab7c0cb9d5e1d05a
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -21,6 +21,10 @@ Moon Source é uma arquitetura pública de referência para decidir qual context
 ## Projetos irmãos
 
 Parte de uma família de quatro arquiteturas públicas independentes: [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (sistemas de domínio aplicados) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (orquestração da execução) · [PRISMA](https://github.com/luahelenammc/PRISMA) (perspectivas e personas adaptativas). [Explore os projetos irmãos e sua relação com Moon Source](../ECOSYSTEM.md). Cada projeto pode ser usado de forma independente; são pontes opcionais de método, não dependências.
+
+<!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
+**Chegou agora ao ecossistema de IA Moon?** Use o [Bootstrap de Configuração Personalizada de IA](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md) para conhecer as quatro arquiteturas e receber recomendações baseadas no contexto realmente disponível sobre você.
+<!-- /MOON-AI-ECOSYSTEM-BOOTSTRAP -->
 
 ## Como o Moon Source funciona
 
