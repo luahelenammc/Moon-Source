@@ -8,9 +8,16 @@
 
 Moon Source is a public reference architecture for deciding which context AI should use, which source governs, what may change, and how useful context stays legible over time. This repository is its canonical public body.
 
-## Sister projects
+## 🌌 The Moon AI ecosystem
 
-Part of a family of four independent public architectures: [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (applied domain systems) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (execution orchestration) · [PRISMA](https://github.com/luahelenammc/PRISMA) (adaptive perspectives and personas). [Explore the sister projects and how they relate to Moon Source](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
+Four independent public architectures with complementary roles. Follow the path that fits your task; combine them selectively, without treating the family as a mandatory stack.
+
+- 🌙 **[Moon Source](https://github.com/luahelenammc/Moon-Source)** — context, source authority and continuity. **← You are here**
+- 🧭 **[Moon Cortex](https://github.com/luahelenammc/Moon-Cortex)** — applied domain systems for concrete needs.
+- ⚙️ **[AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol)** — model-neutral orchestration across available models, tools and execution surfaces.
+- 🔮 **[PRISMA](https://github.com/luahelenammc/PRISMA)** — documentary reconstruction and clearly labeled perspective and persona exploration.
+
+[See how the four relate](ECOSYSTEM.md).
 
 <!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
 **New to the Moon AI ecosystem?** Use the [Personalized AI Setup Bootstrap](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md) for a clear introduction to the four architectures and recommendations grounded in your own available context.
