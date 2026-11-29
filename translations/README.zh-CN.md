@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: zh-CN
 source: ../README.md
-source_sha256: c7b0dafbaf234120f214cf20ba6f6096716a86d192b6afc97f91b509ecb28ec9
+source_sha256: 265295f8f9ba35ff048810189fbc795f986f83af676645ffab7c0cb9d5e1d05a
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -21,6 +21,10 @@ Moon Source 是一套公开参考架构，用于决定 AI 应使用哪些上下�
 ## 姊妹项目
 
 这是四个独立公开架构组成的系列之一： [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (应用领域系统) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (执行编排) · [PRISMA](https://github.com/luahelenammc/PRISMA) (自适应视角与角色模拟). [了解姊妹项目及其与 Moon Source 的关系](../ECOSYSTEM.md). 各项目均可独立使用；这些是可选的方法桥梁，并非依赖关系。
+
+<!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
+**刚接触 Moon AI 生态？** 使用[个性化 AI 设置引导文件](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md)，了解四种架构，并获得基于 AI 实际可用个人上下文的建议。
+<!-- /MOON-AI-ECOSYSTEM-BOOTSTRAP -->
 
 ## Moon Source 如何发挥作用
 
