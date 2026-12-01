@@ -32,7 +32,7 @@ This matrix records the evidence available for the Moon Source implementation br
 | T23 | NOT_RUN | Aggregator handles missing/stale states by method; no recipient delivery or deduplication service was exercised. |
 | T24 | PASS | Registry and manifest contain no grant-writer authority; economic import is explicitly read-only. No grant was emitted. |
 | T25 | PASS | New federation artifacts use synthetic references; scan found no private Drive URL, account ID, bot identifier, quota, or personal runtime configuration. |
-| T26 | PASS | Agentic Continuity canonical-only ZIP rebuilt and checked for deterministic bytes, source hashes, license, archive structure, and local links. Other skill packages were outside this isolated check. |
+| T26 | PASS | Agentic Continuity canonical-only ZIP plus three skill archives that embed the updated Responsibility Map were rebuilt and checked for deterministic bytes, source hashes, license, archive structure, and local links; unrelated packages were not regenerated. |
 | T27 | NOT_RUN | No live peer fetch was required or run; staged manifests tolerate the intermediate release state without reporting CONFIRMED. |
 | T28 | PASS | Only Moon Source is the target. No PRISMA/Cortex edit, new repository, hosted service, external routine, or private-runtime write was made. |
 
@@ -42,8 +42,8 @@ This matrix records the evidence available for the Moon Source implementation br
 - python scripts/validate_agentic_federation.py --check — PASS: local manifests, schema digests, and synthetic fixtures.
 - python scripts/test_agentic_federation.py — PASS: 5 regression tests.
 - python scripts/check_readme_translations.py — PASS: source SHA and four translations synchronized.
-- python scripts/build_public_skills.py --check — PASS for the isolated Agentic Continuity package.
-- python scripts/test_public_skill_packages.py — PASS for the isolated Agentic Continuity package.
+- python scripts/build_public_skills.py --check — PASS for Agentic Continuity and the three public skill bundles that embed the changed Responsibility Map; a base-snapshot run also passed before that dependency closure was rebuilt.
+- python scripts/test_public_skill_packages.py — PASS for Agentic Continuity and the three affected public skill bundles; unrelated skill packages were left unchanged.
 - Python compilation of the changed federation scripts and maintenance entrypoint — PASS.
 
 The full repository validation workflow and cross-repository compatibility remain for CI/readback. No provider-level behavior, authorization enforcement, durable transport, notification, runtime installation, or longitudinal effectiveness was demonstrated.
