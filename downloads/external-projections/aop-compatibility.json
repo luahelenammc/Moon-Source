@@ -1,18 +1,18 @@
 {
   "canonical_repository": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol",
-  "canonical_commit": "6fe12dcb579556e875817aadc13e120f144f5224",
+  "canonical_commit": "e47ed5007ccad70c5dc54c08bcbe3ce904c9c284",
   "protocol_version": "6.9",
   "core_path": "ADAPTIVE_ORCHESTRATION_PROTOCOL.md",
   "core_sha256": "23d92ddc2d237ae763eb7cfb77dffcf47fd773e1222c478ae34f875cd2f28dc7",
   "composite_zip_path": "downloads/adaptive-orchestration-protocol.zip",
-  "composite_zip_sha256": "73668d2b07bc7d67f21e2c18c775c439e10fff311ea9f938fe1523f649e73b5d",
+  "composite_zip_sha256": "dc14794718fb3526c38cc886d48d73171be294e27a1c332c845f3bce30577f0f",
   "compatibility_composite_paths": [
     "downloads/adaptive-orchestration-protocol.zip",
     "downloads/chat-work-routing-protocol.zip"
   ],
   "skill_source_path": "skills/moon-adaptive-orchestration/SKILL.md",
   "skill_zip_path": "downloads/skills/moon-adaptive-orchestration.zip",
-  "skill_zip_sha256": "9190de0f2d4be853b741e9a58c65310470190ba8189747f61ccdbd0b3baa84fe",
+  "skill_zip_sha256": "28a4fd6d39d079f51456927eb1394d3885b04e40dec4ffef61b92739e749bdf2",
   "compatibility_skill_path": "downloads/skills/moon-adaptive-orchestration.zip",
   "pointer_paths": {
     "portables/adaptive-orchestration/README.md": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol",
