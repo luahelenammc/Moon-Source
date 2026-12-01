@@ -40,3 +40,9 @@ The public machine-readable [federation manifest](federation.json) describes thi
 A valid JSON object proves only structural conformity. READY is not dispatch; ACK is not completion; RETURNED is not acceptance; a configuration receipt is not proof of effectiveness. The originating Control Root independently reads the result, reconciles the source revision, accepts or rejects the delta, and closes the mission. Missing reports remain missing or stale, never NO_DELTA by silence.
 
 The federation uses the existing [Cross-Source Mirror Sync Protocol](../docs/CROSS_SOURCE_MIRROR_PROTOCOL.md), not a second mirror doctrine. Links and manifests enable discovery; they do not provide authorization, automatic synchronization, or a live runtime.
+
+<!-- MOON-SOURCE-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).

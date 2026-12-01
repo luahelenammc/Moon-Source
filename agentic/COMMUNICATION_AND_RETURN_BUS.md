@@ -40,3 +40,9 @@ No fan-out or polling is implied. Use a reserved receiver channel and a selectiv
 If connector A fails, the mission and checkpoint remain owned by their source. A route change to connector/runtime B requires observed capability and authorization, plus a new route/receipt reference; it does not transfer credentials or silently retry an external side effect. If access is denied, stop that route and preserve evidence. Use a legitimate alternative only when it is authorized.
 
 Keep payloads at the minimum necessary. Use opaque source/workspace references in the bus, not copied restricted corpora. A schema-valid packet never grants permission or establishes a secure channel.
+
+<!-- MOON-SOURCE-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).

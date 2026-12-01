@@ -36,3 +36,9 @@ If the AOP peer is absent, stale, or contract-incompatible, the Source organ rem
 Return an idempotent receipt linked to the mission, source revision, checkpoint, and evidence class. Keep executor claim, provider readback, independent readback, and synthetic test evidence distinguishable. A receipt reports a state; it does not accept its own work. The originating Control Root performs postflight, compares actual source and workspace revisions, resolves the delta, and records acceptance or a precise blocker.
 
 No silence means NO_DELTA. Missing, stale, or unverified reports have their own states and require a follow-up only when authorized and material. See [communication and return bus](COMMUNICATION_AND_RETURN_BUS.md).
+
+<!-- MOON-SOURCE-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).

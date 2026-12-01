@@ -12,14 +12,14 @@
       "id": "mission-envelope",
       "path": "agentic/contracts/mission-envelope.schema.json",
       "version": "1.0.0",
-      "sha256": "fbb3a4d9ed2fc226c7a5f5a84aa63152ad11003ff57da12f3884cfbaeffff1c7",
+      "sha256": "c9859e1df8f32e2aea61a94e35f08478880cb9661a190f988c2d785cc17c7bae",
       "authority": "moon-source.agentic-continuity"
     },
     {
       "id": "agent-registry",
       "path": "agentic/contracts/agent-registry.schema.json",
       "version": "1.0.0",
-      "sha256": "f977f3a9b0c6215e817237b5cecd4d34ce8e7be308df8569c79cd0e9ec49157f",
+      "sha256": "65bce09b90c41f636d1fb4c5d9e57916188cda3c918161a722b46ac46e84efdd",
       "authority": "moon-source.agentic-continuity"
     }
   ],
@@ -50,5 +50,14 @@
   "compatibility_reason": "The AOP manifest and economic schema digest are referenced but not yet read back from AOP main; bilateral compatibility is staged, not confirmed.",
   "claim_ceiling": "Public method and synthetic reference contracts only; not a hosted fleet runtime, automatic transport, verified provider integration, hard enforcement, savings, or longitudinal effectiveness.",
   "canonical_source_path": "docs/AGENTIC_CONTINUITY.md",
-  "canonical_source_version": "1.2"
+  "canonical_source_version": "1.2",
+  "_moon_source_public_stamp": {
+    "project": "Moon Source",
+    "creator": "Lua Helena Moon Martins Cardoso (Moon)",
+    "ai_assisted_coauthor": "Áurion",
+    "licensing": "https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md",
+    "use_and_attribution": "https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md",
+    "full_source": "https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip",
+    "contact": "Questions, suggestions, or proposals? Feel free to contact me at LuaHelenaMMC@gmail.com."
+  }
 }

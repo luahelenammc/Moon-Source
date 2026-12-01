@@ -36,3 +36,9 @@ An installed configuration does not demonstrate longitudinal effectiveness, savi
 ## Defragmented fleet backlog
 
 Use stable task-unit identity and explicit priority/risk/deadline/impact, interruption reason, current route and checkpoint. Preserve the cursor until the originating root verifies a valid disposition. Do not use an iteration counter as a substitute for a stable cursor, and do not invent backlog to justify a scheduled run.
+
+<!-- MOON-SOURCE-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).
