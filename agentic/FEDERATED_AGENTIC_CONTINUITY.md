@@ -3,6 +3,8 @@
 
 # Federated Agentic Continuity 1.2
 
+**Legacy compatibility snapshot.** [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns current fleet composition when both origin manifests publish `moon-agentic-composition-succession/1`. Until both markers are observed, the previous governing method remains in force. After activation, these legacy paths are offline compatibility snapshots, not competing composition authority. Source retains individual continuity, envelope/registry semantics and source-owned receipts. See [compatibility receipt](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/COMPATIBILITY_RECEIPT.md). [Current composition surface](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/FEDERATED_CONTINUITY.md). The text below retains the prior offline reference and historical evidence.
+
 **Canonical base:** [Agentic Continuity](../docs/AGENTIC_CONTINUITY.md) · **Shared contract:** agentic-governance/1 · **Status:** staged method and reference schemas
 
 This is an additive fleet-level extension to Agentic Continuity 1.1. It preserves its mandate, live-source authority, bounded runs, DEFRAG, checkpoints, dual-surface mutation/readback, and optional human-facing decisions. It does not replace that contract, turn it into an AOP dependency, or introduce an autonomous runtime.

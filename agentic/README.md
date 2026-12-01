@@ -3,7 +3,7 @@
 
 # Federated Agentic Governance
 
-**Successor candidate:** [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) is the new home proposed for fleet composition. This legacy route remains authoritative until coordinated cutover and retains Source-owned contracts afterward. No change to single-agent continuity, permissions, or existing contract IDs.
+**Composition succession.** [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns current fleet composition when both origin manifests publish `moon-agentic-composition-succession/1`. Until both markers are observed, the previous governing method remains in force. After activation, these legacy paths are offline compatibility snapshots, not competing composition authority. Source retains individual continuity, envelope/registry semantics and source-owned receipts. See [compatibility receipt](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/COMPATIBILITY_RECEIPT.md).
 
 **Shared project ID:** federated-agentic-governance · **Contract:** agentic-governance/1 · **Status:** published; observed release pair confirmed
 
