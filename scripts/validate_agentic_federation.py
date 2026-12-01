@@ -123,9 +123,12 @@ def validate_local() -> list[str]:
         return [str(exc)]
     if manifest.get("schema_version") != "1.0.0" or manifest.get("project_id") != "federated-agentic-governance":
         errors.append("wrong manifest schema or project_id")
-    if manifest.get("organ_id") != "moon-source" or manifest.get("contract_versions") != [CONTRACT]:
+    if manifest.get("organ_id") != "moon-source.agentic-continuity" or manifest.get("contract_versions") != [CONTRACT]:
         errors.append("wrong organ_id or contract version")
-    if manifest.get("entrypoint") != "agentic/README.md":
+    if (manifest.get("entrypoint") != "agentic/README.md"
+            or manifest.get("canonical_source") != "https://github.com/luahelenammc/Moon-Source/blob/main/docs/AGENTIC_CONTINUITY.md"
+            or manifest.get("canonical_source_path") != "docs/AGENTIC_CONTINUITY.md"):
+
         errors.append("wrong entrypoint")
     if manifest.get("compatibility_status") not in ("PARTIAL", "CONFIRMED", "BLOCKED"):
         errors.append("compatibility status must be explicit")
@@ -140,7 +143,8 @@ def validate_local() -> list[str]:
             errors.append(f"{ident} export path/digest mismatch")
     imports = manifest.get("imports", [])
     econ = imports[0] if imports else {}
-    if (econ.get("organ_id") != "adaptive-orchestration-protocol"
+    if (econ.get("organ_id") != "aop.agentic-orchestration"
+            or econ.get("repo") != "luahelenammc/Adaptive-Orchestration-Protocol"
             or econ.get("schema_path") != "agentic/contracts/resource-grant.schema.json"
             or econ.get("version") != "1.0.0"
             or econ.get("sha256") != AOP_DIGEST
