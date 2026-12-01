@@ -10,7 +10,7 @@ This matrix records the evidence available for the Moon Source implementation br
 | T01 | PASS | Existing Agentic Continuity remains the standalone contract; the old synthetic checkpoint validator passed. No new fields are mandatory for a single run. |
 | T02 | PASS | Existing AC 1.1 sample checkpoint passed validate_agentic_checkpoint.py; the 1.1 bootstrap path remains and the extension is additive. |
 | T03 | PASS | Manifest fallback and standalone boundaries are checked locally; the AOP-dependent step is marked PARTIAL/PEER_UNAVAILABLE. |
-| T04 | NOT_RUN | Local schemas and manifest digests validate; dynamic bilateral compatibility cannot be confirmed until both manifests are on main. |
+| T04 | PASS | Published manifests and three schema bodies read back at the merged release commits; reciprocal identities, versions, ownership and SHA-256 pins match. See the [compatibility receipt](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/agentic/COMPATIBILITY_RECEIPT.md). |
 | T05 | PASS | Synthetic READY/manual packet validates and documentation distinguishes READY, ACK, RETURNED, and acceptance. No dispatch was performed. |
 | T06 | PASS | Regression test detects a repeated message ID in a synthetic packet list; no real side effect or provider ledger was exercised. |
 | T07 | NOT_RUN | Connector-failure rerouting is specified, but no real connector or authorized fallback route was exercised. |
@@ -33,7 +33,7 @@ This matrix records the evidence available for the Moon Source implementation br
 | T24 | PASS | Registry and manifest contain no grant-writer authority; economic import is explicitly read-only. No grant was emitted. |
 | T25 | PASS | New federation artifacts use synthetic references; scan found no private Drive URL, account ID, bot identifier, quota, or personal runtime configuration. |
 | T26 | PASS | Agentic Continuity canonical-only ZIP plus three skill archives that embed the updated Responsibility Map were rebuilt and checked for deterministic bytes, source hashes, license, archive structure, and local links; unrelated packages were not regenerated. |
-| T27 | NOT_RUN | No live peer fetch was required or run; staged manifests tolerate the intermediate release state without reporting CONFIRMED. |
+| T27 | PARTIAL | Staged offline validation passed before publication; the published release pair was confirmed by read-only GitHub retrieval. Live peer failure/incompatibility was not separately executed. |
 | T28 | PASS | Only Moon Source is the target. No PRISMA/Cortex edit, new repository, hosted service, external routine, or private-runtime write was made. |
 
 ## Checks executed
@@ -46,7 +46,7 @@ This matrix records the evidence available for the Moon Source implementation br
 - python scripts/test_public_skill_packages.py — PASS for Agentic Continuity and the three affected public skill bundles; unrelated skill packages were left unchanged.
 - Python compilation of the changed federation scripts and maintenance entrypoint — PASS.
 
-The full repository validation workflow and cross-repository compatibility remain for CI/readback. No provider-level behavior, authorization enforcement, durable transport, notification, runtime installation, or longitudinal effectiveness was demonstrated.
+The full source validation workflow passed on the merged candidate; bilateral contract compatibility was confirmed by readback. No provider-level behavior, authorization enforcement, durable transport, notification, runtime installation, or longitudinal effectiveness was demonstrated.
 
 <!-- MOON-SOURCE-PUBLIC-STAMP -->
 
