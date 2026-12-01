@@ -3,7 +3,7 @@
 
 # Federated Agentic Governance
 
-**Shared project ID:** federated-agentic-governance · **Contract:** agentic-governance/1 · **Status:** staged, partial compatibility
+**Shared project ID:** federated-agentic-governance · **Contract:** agentic-governance/1 · **Status:** published; observed release pair confirmed
 
 Federated Agentic Governance is a bounded public method for coordinating recoverable work across agents and execution runtimes. It joins two independent organs: **AOP / Agentic Orchestration** owns routing and economic admission; **Moon Source / Agentic Continuity** owns mandate-preserving state, the transport envelope, registry metadata, and return circulation. Neither organ becomes the other's dependency or authority.
 
@@ -31,7 +31,7 @@ This is a documented protocol and reference architecture. It does not create an 
 
 Use Agentic Continuity when a continuing task needs recoverable state, recurring coverage, or accountable source/workspace return. Use the federated extension only when two or more authorized agentic organs genuinely need to coordinate. A one-off task, single agent, or standalone organ keeps its existing path without new required fields.
 
-The public machine-readable [federation manifest](federation.json) describes this organ and its peer contract. It is currently staged as PARTIAL because the AOP manifest and economic schema are not yet both published on main. Until a pinned peer release and digest are read back, work can continue in standalone mode while a dependent federation step reports PEER_UNAVAILABLE or CONTRACT_INCOMPATIBLE. Offline checks never download or execute peer code.
+The public machine-readable [federation manifest](federation.json) describes this organ and its peer contract. The offline declaration remains PARTIAL (fail closed); the [published compatibility receipt](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/agentic/COMPATIBILITY_RECEIPT.md) records the confirmed release pair. This is a dated observation, not a guarantee of current compatibility. Until a pinned peer release and digest are read back, work can continue in standalone mode while a dependent federation step reports PEER_UNAVAILABLE or CONTRACT_INCOMPATIBLE. Offline checks never download or execute peer code.
 
 - [Validation matrix](VALIDATION_MATRIX.md) records the bounded local checks and untested host-dependent cases.
 
