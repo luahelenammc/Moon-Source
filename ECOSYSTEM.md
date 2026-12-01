@@ -1,6 +1,6 @@
 # Sister projects · Moon Source
 
-**Four independent public architectures for human–AI collaboration, created by Lua Helena Moon Martins Cardoso (Moon).**
+**Five independently usable public architectures for human–AI collaboration, created by Lua Helena Moon Martins Cardoso (Moon).**
 
 You are in **Moon Source**, the public architecture for context and source governance: which evidence and instructions govern, what can change, and how provenance and continuity are preserved.
 
@@ -13,6 +13,7 @@ You are in **Moon Source**, the public architecture for context and source gover
 | **[Moon Source](https://github.com/luahelenammc/Moon-Source) (you are here)** | Context and source governance | Identify which context governs, preserve provenance and continuity, and plan authorized source changes. |
 | [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) | Applied domain systems | Choose a domain method for finance, social support, probability, image or music. |
 | [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) | Execution orchestration | Route work across available models, tools and workers; verify convergence. |
+| [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) | Federated agentic governance (foundation candidate) | Coordinate persistent agents across authorized environments. |
 | [PRISMA](https://github.com/luahelenammc/PRISMA) | Adaptive perspectives and personas | Compare source-grounded perspectives, labeled simulations and structured disagreement. |
 
 ## How the projects can work together
@@ -22,7 +23,7 @@ AOP and Moon Source publish a bounded, optional [Federated Agentic Governance me
 
 For example, a team preparing a decision about an uncertain project outcome could use Moon Source to establish governing evidence and continuity, Moon Cortex's probability method to calibrate uncertainty, PRISMA to examine competing interpretations, and AOP to route and verify any work that needs multiple available capabilities. This is an illustrative composition, not a required pipeline or evidence of a deployed integration.
 
-Each project is independently usable and owns its own method, public documentation and release decisions. Choose only the methods that help. A link does not install a runtime, create agents, grant tool access or transfer authority over a person's data, project facts or decisions. The human or authorized project retains that authority.
+Moon Source, AOP and Moon Agentic constitute the [Moon Source Governance Architecture](docs/GOVERNANCE_FAMILY.md). [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns current fleet composition when both origin manifests publish `moon-agentic-composition-succession/1`. Until both markers are observed, the previous governing method remains in force. After activation, these legacy paths are offline compatibility snapshots, not competing composition authority. Source retains individual continuity, envelope/registry semantics and source-owned receipts. See [compatibility receipt](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/COMPATIBILITY_RECEIPT.md). Each project is independently usable and owns its own method, public documentation and release decisions. Choose only the methods that help. A link does not install a runtime, create agents, grant tool access or transfer authority over a person's data, project facts or decisions. The human or authorized project retains that authority.
 
 The [Moon Cortex Federation Atlas](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.md) maintains the shared discovery index and route-checking contract. This page is a local orientation surface, not a second registry or a copy of sibling methods.
 

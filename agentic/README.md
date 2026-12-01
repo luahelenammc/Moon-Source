@@ -3,6 +3,8 @@
 
 # Federated Agentic Governance
 
+**Composition succession.** [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns current fleet composition when both origin manifests publish `moon-agentic-composition-succession/1`. Until both markers are observed, the previous governing method remains in force. After activation, these legacy paths are offline compatibility snapshots, not competing composition authority. Source retains individual continuity, envelope/registry semantics and source-owned receipts. See [compatibility receipt](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/COMPATIBILITY_RECEIPT.md).
+
 **Shared project ID:** federated-agentic-governance · **Contract:** agentic-governance/1 · **Status:** published; observed release pair confirmed
 
 Federated Agentic Governance is a bounded public method for coordinating recoverable work across agents and execution runtimes. It joins two independent organs: **AOP / Agentic Orchestration** owns routing and economic admission; **Moon Source / Agentic Continuity** owns mandate-preserving state, the transport envelope, registry metadata, and return circulation. Neither organ becomes the other's dependency or authority.

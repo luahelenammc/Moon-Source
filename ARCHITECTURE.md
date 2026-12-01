@@ -1,5 +1,7 @@
 # 🏗️ Architecture — Field to Form — Moon Source architecture
 
+Moon Source is the foundational context architecture of the [Moon Source Governance Architecture](docs/GOVERNANCE_FAMILY.md), alongside independently released AOP (execution) and Moon Agentic (federated agency, foundation candidate).
+
 Moon Source is a way to decide what kind of context a human, team, project or institution actually needs before forcing the material into a fixed container.
 
 Its public thesis is:

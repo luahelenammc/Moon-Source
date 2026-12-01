@@ -3,6 +3,8 @@
 
 # Federation validation matrix
 
+**Legacy compatibility snapshot.** [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns current fleet composition when both origin manifests publish `moon-agentic-composition-succession/1`. Until both markers are observed, the previous governing method remains in force. After activation, these legacy paths are offline compatibility snapshots, not competing composition authority. Source retains individual continuity, envelope/registry semantics and source-owned receipts. See [compatibility receipt](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/COMPATIBILITY_RECEIPT.md). [Current composition surface](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/VALIDATION_MATRIX.md). The text below retains the prior offline reference and historical evidence.
+
 This matrix records the evidence available for the Moon Source implementation branch. PASS means the listed bounded check ran and passed; it does not imply a hosted runtime, provider behavior, live cross-repository transport, or economic outcome. Unrun host-dependent work remains explicit.
 
 | ID | Status | Evidence and boundary |

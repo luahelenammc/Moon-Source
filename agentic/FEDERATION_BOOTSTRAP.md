@@ -3,6 +3,8 @@
 
 # Federation Bootstrap
 
+**Legacy compatibility snapshot.** [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) owns current fleet composition when both origin manifests publish `moon-agentic-composition-succession/1`. Until both markers are observed, the previous governing method remains in force. After activation, these legacy paths are offline compatibility snapshots, not competing composition authority. Source retains individual continuity, envelope/registry semantics and source-owned receipts. See [compatibility receipt](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/COMPATIBILITY_RECEIPT.md). [Current composition surface](https://github.com/luahelenammc/Moon-Agentic/blob/main/docs/FEDERATION_BOOTSTRAP.md). The text below retains the prior offline reference and historical evidence.
+
 Use only when two or more existing, authorized agentic organs need to coordinate a continuing task. For a single run or one standalone agent, use the existing method.
 
 1. Identify the human owner, originating Control Root, purpose, acceptance condition, boundaries, recipient, and source of record.

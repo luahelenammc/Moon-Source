@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: zh-CN
 source: ../README.md
-source_sha256: 677a77939ccf492898e182196cbd7052d3709b61ec20486ea364cb6657cda0f8
+source_sha256: c0bf15165c97dd7400cdc70027afb4302826639325e01e0bebd9abbecc8a15b0
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -20,17 +20,18 @@ Moon Source 是一套公开参考架构，用于决定 AI 应使用哪些上下�
 
 ## 🌌 Moon AI 生态
 
-四个相互独立、职责互补的公开架构。根据当前任务选择合适的路径；需要时再组合使用，不必把它们当作强制流程。
+五种可独立使用、职责互补的公开架构。Moon Source、AOP 和 Moon Agentic 构成紧密集成的治理体系；Moon Cortex 和 PRISMA 提供互补能力。按需选择，不构成强制技术栈。
 
 - 🌙 **[Moon Source](https://github.com/luahelenammc/Moon-Source)** — 上下文、来源权威与连续性治理。**← 当前所在项目**
 - 🧭 **[Moon Cortex](https://github.com/luahelenammc/Moon-Cortex)** — 面向具体领域需求的应用系统。
 - ⚙️ **[AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol)** — 跨可用模型、工具与执行界面的编排。
+- 🕸️ **[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic)** — 联邦式代理治理（基础候选版本）。
 - 🔮 **[PRISMA](https://github.com/luahelenammc/PRISMA)** — 文档重建，以及明确标注的视角与角色探索。
 
-[查看四者之间的关系](../ECOSYSTEM.md)。
+[查看五者之间的关系](../ECOSYSTEM.md)。
 
 <!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
-**刚接触 Moon AI 生态？** 使用[个性化 AI 设置引导文件](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md)，了解四种架构，并获得基于 AI 实际可用个人上下文的建议。
+**刚接触 Moon AI 生态？** 使用[个性化 AI 设置引导文件](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md)，了解五种架构，并获得基于 AI 实际可用个人上下文的建议。
 <!-- /MOON-AI-ECOSYSTEM-BOOTSTRAP -->
 
 ## Moon Source 如何发挥作用
