@@ -44,3 +44,17 @@ path = "downloads/external-projections/*.json"
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Lua Helena Moon Martins Cardoso (Moon)"
 SPDX-License-Identifier = "CC-BY-4.0"
+
+# Federation contract schemas and synthetic implementation fixtures.
+[[annotations]]
+path = ["agentic/contracts/*.json", "agentic/examples/**/*.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Lua Helena Moon Martins Cardoso (Moon)"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Federation discovery metadata follows the public registry license.
+[[annotations]]
+path = "agentic/federation.json"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Lua Helena Moon Martins Cardoso (Moon)"
+SPDX-License-Identifier = "CC-BY-4.0"

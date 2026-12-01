@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/luahelenammc/Moon-Source/blob/main/agentic/contracts/mission-envelope.schema.json",
+  "title": "Federated Agentic Governance mission envelope",
+  "description": "Transport metadata only. A valid envelope does not authenticate a sender, grant authority, create a trigger, reserve resources, or prove execution.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "agentic-governance/1"
+    },
+    "message_type": {
+      "enum": [
+        "mission_packet",
+        "resource_request",
+        "grant_reference",
+        "execution_receipt",
+        "configuration_receipt",
+        "decision_notice"
+      ]
+    },
+    "message_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "correlation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "supersedes_message_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sender": {
+      "type": "string",
+      "minLength": 1
+    },
+    "receiver": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mandate_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checkpoint_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expires_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "trigger_binding": {
+      "enum": [
+        "manual",
+        "authorized_existing_trigger",
+        "unavailable"
+      ]
+    },
+    "payload_ref": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Opaque locator to an authorized payload; do not embed restricted corpus content."
+    },
+    "privacy_class": {
+      "enum": [
+        "public",
+        "restricted",
+        "policy_defined"
+      ]
+    },
+    "resource_ref": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Optional read-only reference to the AOP-owned economic ledger/grant."
+    },
+    "evidence_class": {
+      "enum": [
+        "synthetic_fixture",
+        "executor_claim",
+        "provider_readback",
+        "independent_readback"
+      ]
+    },
+    "proof_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema",
+    "message_type",
+    "message_id",
+    "correlation_id",
+    "sender",
+    "receiver",
+    "status"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "message_type": {
+            "const": "mission_packet"
+          }
+        },
+        "required": [
+          "message_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "mandate_ref",
+          "source_ref",
+          "source_revision",
+          "checkpoint_ref",
+          "issued_at",
+          "expires_at",
+          "trigger_binding",
+          "payload_ref",
+          "privacy_class"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "message_type": {
+            "const": "resource_request"
+          }
+        },
+        "required": [
+          "message_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "mandate_ref",
+          "resource_ref",
+          "issued_at",
+          "expires_at",
+          "status"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "message_type": {
+            "const": "grant_reference"
+          }
+        },
+        "required": [
+          "message_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "resource_ref",
+          "issued_at",
+          "expires_at",
+          "status"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "message_type": {
+            "const": "execution_receipt"
+          }
+        },
+        "required": [
+          "message_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "mandate_ref",
+          "checkpoint_ref",
+          "issued_at",
+          "evidence_class",
+          "status"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "message_type": {
+            "const": "configuration_receipt"
+          }
+        },
+        "required": [
+          "message_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "mandate_ref",
+          "issued_at",
+          "evidence_class",
+          "status"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "message_type": {
+            "const": "decision_notice"
+          }
+        },
+        "required": [
+          "message_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "mandate_ref",
+          "issued_at",
+          "status"
+        ]
+      }
+    }
+  ],
+  "_moon_source_public_stamp": {
+    "project": "Moon Source",
+    "creator": "Lua Helena Moon Martins Cardoso (Moon)",
+    "ai_assisted_coauthor": "Áurion",
+    "licensing": "https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md",
+    "use_and_attribution": "https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md",
+    "full_source": "https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip",
+    "contact": "Questions, suggestions, or proposals? Feel free to contact me at LuaHelenaMMC@gmail.com."
+  }
+}

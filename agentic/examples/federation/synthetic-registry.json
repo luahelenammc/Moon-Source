@@ -1,0 +1,39 @@
+{
+  "schema": "agentic-governance/1",
+  "agent_id": "example:editorial-reviewer",
+  "mandate_ref": "mandate:synthetic-01",
+  "owner_ref": "role:project-owner",
+  "jurisdiction_ref": "source:synthetic-editorial-policy",
+  "method_version": "1.2",
+  "host": "example-host",
+  "capability_observations": [
+    "manual packet review",
+    "read-only source lookup"
+  ],
+  "source_manifest_ref": "source-manifest:synthetic-01",
+  "workspace_ref": "workspace:synthetic-01",
+  "channels": {
+    "reserved_inbox_ref": "channel:reserved-for-example-editorial-reviewer",
+    "outbound_ref": "channel:synthetic-return"
+  },
+  "configuration_mirror_ref": "mirror:synthetic-configuration",
+  "routine_state": "paused",
+  "work_status": "idle",
+  "dependencies": [],
+  "trigger_binding": "manual",
+  "checkpoint_ref": "checkpoint:synthetic-01",
+  "authority_refs": [
+    "policy:synthetic-owner-authorization"
+  ],
+  "last_readback": null,
+  "policy_ref": "policy:synthetic-fleet-governance",
+  "_moon_source_public_stamp": {
+    "project": "Moon Source",
+    "creator": "Lua Helena Moon Martins Cardoso (Moon)",
+    "ai_assisted_coauthor": "Áurion",
+    "licensing": "https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md",
+    "use_and_attribution": "https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md",
+    "full_source": "https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip",
+    "contact": "Questions, suggestions, or proposals? Feel free to contact me at LuaHelenaMMC@gmail.com."
+  }
+}

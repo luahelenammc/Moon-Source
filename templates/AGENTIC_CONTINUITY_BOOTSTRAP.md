@@ -35,6 +35,10 @@
 
 **First:** process one small non-sensitive example in read-only mode; produce bounded output, source references, a checkpoint and verification results. **Second (separate execution):** recover checkpoint, skip duplicate stable key, resume next unit and confirm no unauthorized write or notification. Only after passing these gates may the owner consider a recurring trigger.
 
+## Optional multi-agent extension
+
+If this mandate truly spans multiple agents or runtimes, use the [Federated Agentic Governance entry point](../agentic/README.md) and [federation bootstrap](../agentic/FEDERATION_BOOTSTRAP.md). Keep one originating Control Root, stable agent IDs, source/workspace separation, authorized triggers and independent return readback. Do not add this layer to a single-run or standalone task.
+
 <!-- MOON-SOURCE-PUBLIC-STAMP -->
 
 ---

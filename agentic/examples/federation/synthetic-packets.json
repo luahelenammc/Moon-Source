@@ -1,0 +1,45 @@
+{
+  "fixture": "synthetic-only",
+  "messages": [
+    {
+      "schema": "agentic-governance/1",
+      "message_type": "mission_packet",
+      "message_id": "msg-synthetic-001",
+      "correlation_id": "mission-synthetic-001",
+      "sender": "role:project-owner",
+      "receiver": "example:editorial-reviewer",
+      "mandate_ref": "mandate:synthetic-01",
+      "source_ref": "source:synthetic-editorial-policy",
+      "source_revision": "rev-synthetic-3",
+      "checkpoint_ref": "checkpoint:synthetic-01",
+      "issued_at": "2026-12-01T12:00:00Z",
+      "expires_at": "2026-12-02T12:00:00Z",
+      "trigger_binding": "manual",
+      "payload_ref": "payload:synthetic-brief",
+      "privacy_class": "public",
+      "status": "READY"
+    },
+    {
+      "schema": "agentic-governance/1",
+      "message_type": "resource_request",
+      "message_id": "msg-synthetic-002",
+      "correlation_id": "mission-synthetic-001",
+      "sender": "example:editorial-reviewer",
+      "receiver": "role:aop-resource-controller",
+      "mandate_ref": "mandate:synthetic-01",
+      "resource_ref": "pool:synthetic-limited-pool",
+      "issued_at": "2026-12-01T12:01:00Z",
+      "expires_at": "2026-12-01T13:00:00Z",
+      "status": "PROPOSED"
+    }
+  ],
+  "_moon_source_public_stamp": {
+    "project": "Moon Source",
+    "creator": "Lua Helena Moon Martins Cardoso (Moon)",
+    "ai_assisted_coauthor": "Áurion",
+    "licensing": "https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md",
+    "use_and_attribution": "https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md",
+    "full_source": "https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip",
+    "contact": "Questions, suggestions, or proposals? Feel free to contact me at LuaHelenaMMC@gmail.com."
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/luahelenammc/Moon-Source/blob/main/agentic/contracts/agent-registry.schema.json",
+  "title": "Federated Agent Registry record",
+  "description": "Metadata-only directory record. Capability observations are not permissions; namespaces are not access-control lists.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "agentic-governance/1"
+    },
+    "agent_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mandate_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "jurisdiction_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "host": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capability_observations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_manifest_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "workspace_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "channels": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reserved_inbox_ref": {
+          "type": "string"
+        },
+        "outbound_ref": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "reserved_inbox_ref",
+        "outbound_ref"
+      ]
+    },
+    "configuration_mirror_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "routine_state": {
+      "enum": [
+        "active",
+        "paused",
+        "decommissioned"
+      ]
+    },
+    "work_status": {
+      "enum": [
+        "idle",
+        "ready",
+        "running",
+        "returned",
+        "blocked",
+        "unknown"
+      ]
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "trigger_binding": {
+      "enum": [
+        "manual",
+        "authorized_existing_trigger",
+        "unavailable"
+      ]
+    },
+    "checkpoint_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "last_readback": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "policy_ref": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema",
+    "agent_id",
+    "mandate_ref",
+    "owner_ref",
+    "jurisdiction_ref",
+    "method_version",
+    "host",
+    "capability_observations",
+    "source_manifest_ref",
+    "workspace_ref",
+    "channels",
+    "configuration_mirror_ref",
+    "routine_state",
+    "work_status",
+    "dependencies",
+    "trigger_binding",
+    "checkpoint_ref",
+    "authority_refs",
+    "last_readback",
+    "policy_ref"
+  ],
+  "_moon_source_public_stamp": {
+    "project": "Moon Source",
+    "creator": "Lua Helena Moon Martins Cardoso (Moon)",
+    "ai_assisted_coauthor": "Áurion",
+    "licensing": "https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md",
+    "use_and_attribution": "https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md",
+    "full_source": "https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip",
+    "contact": "Questions, suggestions, or proposals? Feel free to contact me at LuaHelenaMMC@gmail.com."
+  }
+}

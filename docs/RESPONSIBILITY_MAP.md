@@ -15,6 +15,7 @@ The following objects can work together, but they do not perform the same job.
 | Connector / app | Bounded access or action surface | Carry read, search or authorized action capability between the AI and a substrate | Mutation authority, exhaustive understanding or semantic ownership |
 | Context Receipt | Context-path evidence | Record the governing sources, authority, freshness, scope, exclusions and verification that materially justified a result | A mandatory ceremony, a source of authority or a substitute for ordinary operation evidence |
 | Project | Bounded work domain | Define purpose, jurisdiction, participants and outputs | A single task |
+| Federated Agentic Governance | Optional coordination across existing agents | Preserve shared mandate, stable identities, transport references and accountable returns across independent organs | A hosted fleet runtime, scheduler, shared authority or resource grant |
 | Procedure | Reusable way of working | Describe how an operation is performed | A source of truth for all facts |
 | Skill | [Portable procedural projection](PROCEDURAL_PROJECTION.md) | Trigger and execute a reusable procedure | A magical capability or private corpus |
 | Operational device | Bounded operational embodiment | Execute a reusable procedure on a named surface with state, guards, failure behavior and receipts | Semantic authority, unrestricted automation or new privilege |

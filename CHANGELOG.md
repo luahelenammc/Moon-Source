@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-01 — Agentic Continuity 1.2: federated fleet method
+
+- Extend the existing continuity contract with a metadata-only registry, versioned transport envelope, selective return bus, optional accountability aggregation and per-agent configuration rollout/readback.
+- Keep AOP as the independent owner of routing, economic admission and resource-grant rules; ship a staged PARTIAL peer manifest until reciprocal main-branch readback is available.
+- Add offline synthetic fixtures and structural regression checks. No hosted runtime, trigger, cross-repository writer or savings claim is introduced.
+
+
 ## 2026-11-28 — Moon Source Language 5.2
 
 - Add the source-backed Visual Semantic Projection contract to the existing MSL passage and surface-projection grammar.

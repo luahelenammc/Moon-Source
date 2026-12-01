@@ -42,6 +42,8 @@ def local_validation_steps() -> list[tuple[str, list[str]]]:
         ("visual semantic projection tests", python_script("test_visual_semantic_projection.py")),
         ("external AOP compatibility projections", python_script("check_aop_compatibility.py")),
         ("agentic checkpoint fixture", python_script("validate_agentic_checkpoint.py")),
+        ("federation contract fixtures", python_script("validate_agentic_federation.py")),
+        ("federation regression tests", python_script("test_agentic_federation.py")),
         ("AI Kernel package", python_script("check_kernel_package.py")),
         ("title/version separation", python_script("check_title_version_separation.py")),
         (

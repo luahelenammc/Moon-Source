@@ -120,6 +120,7 @@ A **portable** is a semantic type of capability; **standalone distribution** is 
 | Embody a recurring procedure on a concrete execution surface with state, guards and receipts | [🛠️ Operational Devices](docs/OPERATIONAL_DEVICES.md) |
 | Keep execution bounded, diagnosable and recoverable where possible | [🛡️ Operational Reliability](docs/OPERATIONAL_RELIABILITY.md) |
 | Resume recurring AI work with verified checkpoints and systematic coverage | [🧭 Agentic Continuity](docs/AGENTIC_CONTINUITY.md) |
+| Coordinate a governed fleet across existing agentic organs | [Federated Agentic Governance](agentic/README.md) |
 | Turn recurring failure into the smallest validated reusable mechanism | [🏭 Failure to Capability — Failure Foundry](docs/FAILURE_FOUNDRY.md) |
 
 For the **problem → first move → observable result → stop line** route across all 16 capabilities, use the [problem-first guide](docs/PROBLEM_TO_METHOD.md). Canonical bodies still govern the actual methods. The independent [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) is maintained in its own repository and is not a Moon Source capability.

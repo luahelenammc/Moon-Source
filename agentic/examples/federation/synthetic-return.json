@@ -1,0 +1,32 @@
+{
+  "fixture": "synthetic-only",
+  "message": {
+    "schema": "agentic-governance/1",
+    "message_type": "execution_receipt",
+    "message_id": "msg-synthetic-return-001",
+    "correlation_id": "mission-synthetic-001",
+    "sender": "example:editorial-reviewer",
+    "receiver": "role:originating-control-root",
+    "mandate_ref": "mandate:synthetic-01",
+    "source_ref": "source:synthetic-editorial-policy",
+    "source_revision": "rev-synthetic-3",
+    "checkpoint_ref": "checkpoint:synthetic-02",
+    "issued_at": "2026-12-01T12:20:00Z",
+    "trigger_binding": "manual",
+    "privacy_class": "public",
+    "evidence_class": "synthetic_fixture",
+    "proof_ref": "proof:synthetic-acceptance-probe",
+    "status": "RETURNED"
+  },
+  "acceptance": "pending-originating-root-postflight",
+  "claim_ceiling": "The fixture demonstrates envelope structure only; it does not show provider access, actual dispatch, execution, integration, acceptance, or persistence.",
+  "_moon_source_public_stamp": {
+    "project": "Moon Source",
+    "creator": "Lua Helena Moon Martins Cardoso (Moon)",
+    "ai_assisted_coauthor": "Áurion",
+    "licensing": "https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md",
+    "use_and_attribution": "https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md",
+    "full_source": "https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip",
+    "contact": "Questions, suggestions, or proposals? Feel free to contact me at LuaHelenaMMC@gmail.com."
+  }
+}
