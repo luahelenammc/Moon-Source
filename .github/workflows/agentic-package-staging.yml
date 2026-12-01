@@ -1,0 +1,30 @@
+name: Stage reproducible public packages
+on:
+  push:
+    branches: [architecture/moon-agentic-federation]
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build_public_skills.py
+      - name: Emit public package bytes for reviewed branch commit
+        run: |
+          python - <<'PY'
+          import base64, pathlib, hashlib
+          for path in ["downloads/skills/moon-preflight.zip","downloads/skills/moon-semantic-reweave.zip","downloads/skills/moon-signal-calibration.zip","downloads/skills/moon-source-hygiene.zip"]:
+              raw = pathlib.Path(path).read_bytes()
+              data = base64.b64encode(raw).decode()
+              print("PACKAGE_BEGIN",path,hashlib.sha256(raw).hexdigest())
+              for i in range(0,len(data),4000):
+                  print("PACKAGE_CHUNK",data[i:i+4000])
+              print("PACKAGE_END",path)
+          PY
+
+# MOON-SOURCE-PUBLIC-STAMP
+# 🌙 Moon Source · Lua Helena Moon Martins Cardoso (Moon) + Áurion (AI-assisted) · Licensing: https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md · Use & attribution: https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md · Full source: https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip · Questions, suggestions, or proposals? Feel free to contact me at LuaHelenaMMC@gmail.com.
