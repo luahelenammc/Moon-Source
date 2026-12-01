@@ -174,13 +174,6 @@ An implementation may begin with **read-only + checkpoint-only** scope; source-w
 
 **First use:** Give an AI with retrieval access this canonical file, the [bootstrap template](../templates/AGENTIC_CONTINUITY_BOOTSTRAP.md) and an authorized, small project description. Ask for a mandate, restricted-source manifest, first synthetic smoke test, checkpoint destination and second-run acceptance test. Do not grant edits or recurring jobs during the initial trial.
 
-<!-- MOON-SOURCE-PUBLIC-STAMP -->
-
----
-
-> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).
-
-
 ## Federated extension — version 1.2
 
 Version 1.2 extends the existing bounded-agent method to a governed fleet when multiple agents or runtimes must preserve one mandate, source revision, checkpoint, and return path. It adds metadata-only identity and capability observations, an idempotent transport envelope, a selective return bus, optional accountability aggregation, and per-agent configuration rollout/readback. These are public method and schema contracts; they are not a hosted registry, live transport, scheduler, connector, or hard enforcement.
@@ -188,3 +181,9 @@ Version 1.2 extends the existing bounded-agent method to a governed fleet when m
 The shared project is [Federated Agentic Governance](../agentic/README.md), contract agentic-governance/1. Moon Source owns mandate continuity, the transport envelope and receipts. AOP independently owns route selection, economic admission, resource-grant schema, and its ledger. Agentic Continuity remains usable on its own; federation is activated only when a real cross-organ dependency exists.
 
 The canonical entry point and staged machine-readable manifest are in the agentic/ directory. Until the reciprocal AOP manifest and schema are read back from its public main branch, status remains PARTIAL and only standalone behavior is confirmed. See the [federation method](../agentic/FEDERATED_AGENTIC_CONTINUITY.md), [communication/return bus](../agentic/COMMUNICATION_AND_RETURN_BUS.md), and [synthetic fixtures](../agentic/examples/federation/README.md).
+
+<!-- MOON-SOURCE-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).
