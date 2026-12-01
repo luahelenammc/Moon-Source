@@ -17,6 +17,9 @@ You are in **Moon Source**, the public architecture for context and source gover
 
 ## How the projects can work together
 
+AOP and Moon Source publish a bounded, optional [Federated Agentic Governance method](agentic/README.md): AOP owns routing and resource admission; Moon Source owns continuity, transport envelopes and return evidence. Their manifests are staged independently; a link or shared project ID does not imply live compatibility, automatic transport or authority transfer.
+
+
 For example, a team preparing a decision about an uncertain project outcome could use Moon Source to establish governing evidence and continuity, Moon Cortex's probability method to calibrate uncertainty, PRISMA to examine competing interpretations, and AOP to route and verify any work that needs multiple available capabilities. This is an illustrative composition, not a required pipeline or evidence of a deployed integration.
 
 Each project is independently usable and owns its own method, public documentation and release decisions. Choose only the methods that help. A link does not install a runtime, create agents, grant tool access or transfer authority over a person's data, project facts or decisions. The human or authorized project retains that authority.

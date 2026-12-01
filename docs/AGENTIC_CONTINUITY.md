@@ -3,13 +3,13 @@
 
 # Agentic Continuity — Moon Source component
 
-**Capability:** Agentic Continuity · **Version:** 1.1 · **Status:** current public method · **Language:** English, language-sensitive execution · **Scope:** bounded personal, team, and project agents, including scheduled executions
+**Capability:** Agentic Continuity · **Version:** 1.2 · **Status:** current public method · **Language:** English, language-sensitive execution · **Scope:** bounded personal, team, and project agents, including scheduled executions
 
 Agentic Continuity helps a task-performing AI **resume governed work instead of restarting a prompt**. It provides a provider-neutral contract for agent mandate, live-source authority, bounded execution, deterministic coverage, recoverable checkpoints, accountable writes, configuration mirrors and human-facing decisions.
 
 It is a **documented protocol and reference architecture**, not a hosted agent, an installed memory feature, an unattended scheduler, a connector, proof of third-party use or a guarantee of cost savings. A product must supply real authentication, storage, scheduling, permissions, transactions and delivery mechanisms.
 
-**Start with:** [the bootstrap template](../templates/AGENTIC_CONTINUITY_BOOTSTRAP.md) and [a synthetic worked case](../examples/agentic-continuity/README.md). For source mutation see [Source Operations](SOURCE_OPERATIONS.md); for source reach [Connected Sources](CONNECTED_SOURCES.md).
+**Start with:** [the bootstrap template](../templates/AGENTIC_CONTINUITY_BOOTSTRAP.md) and [a synthetic worked case](../examples/agentic-continuity/README.md). For fleet-level coordination across existing agents, see [Federated Agentic Governance](../agentic/README.md). For source mutation see [Source Operations](SOURCE_OPERATIONS.md); for source reach [Connected Sources](CONNECTED_SOURCES.md).
 
 ## 1. Responsibility and boundaries
 
@@ -179,3 +179,12 @@ An implementation may begin with **read-only + checkpoint-only** scope; source-w
 ---
 
 > 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).
+
+
+## Federated extension — version 1.2
+
+Version 1.2 extends the existing bounded-agent method to a governed fleet when multiple agents or runtimes must preserve one mandate, source revision, checkpoint, and return path. It adds metadata-only identity and capability observations, an idempotent transport envelope, a selective return bus, optional accountability aggregation, and per-agent configuration rollout/readback. These are public method and schema contracts; they are not a hosted registry, live transport, scheduler, connector, or hard enforcement.
+
+The shared project is [Federated Agentic Governance](../agentic/README.md), contract agentic-governance/1. Moon Source owns mandate continuity, the transport envelope and receipts. AOP independently owns route selection, economic admission, resource-grant schema, and its ledger. Agentic Continuity remains usable on its own; federation is activated only when a real cross-organ dependency exists.
+
+The canonical entry point and staged machine-readable manifest are in the agentic/ directory. Until the reciprocal AOP manifest and schema are read back from its public main branch, status remains PARTIAL and only standalone behavior is confirmed. See the [federation method](../agentic/FEDERATED_AGENTIC_CONTINUITY.md), [communication/return bus](../agentic/COMMUNICATION_AND_RETURN_BUS.md), and [synthetic fixtures](../agentic/examples/federation/README.md).

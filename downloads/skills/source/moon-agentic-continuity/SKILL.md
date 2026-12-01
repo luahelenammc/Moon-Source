@@ -7,7 +7,7 @@ description: "Resume bounded AI agents with verified checkpoints and governed so
 
 ## Source and scope
 
-This skill projects the public Moon Source Agentic Continuity method into a task-aware entry point. Read `references/source/docs/AGENTIC_CONTINUITY.md` before substantive work. Its methods govern mandate, jurisdiction, recovery checkpoints, systematic work-unit coverage, receipts, configuration mirrors and optional notifications. This bundled copy is a snapshot, not live provider state; consult https://github.com/luahelenammc/Moon-Source/blob/main/docs/AGENTIC_CONTINUITY.md when freshness matters, or report uncertainty when retrieval is unavailable. See `references/PROVENANCE.json` for canonical source identities.
+This skill projects the public Moon Source Agentic Continuity method into a task-aware entry point. Read `references/source/docs/AGENTIC_CONTINUITY.md` before substantive work. When a mandate genuinely spans multiple existing agents or runtimes, also read the public [Federated Agentic Governance entry point](https://github.com/luahelenammc/Moon-Source/blob/main/agentic/README.md) and its contract manifest; keep single-run and standalone work on the simpler existing route. Its methods govern mandate, jurisdiction, recovery checkpoints, systematic work-unit coverage, receipts, configuration mirrors and optional notifications. This bundled copy is a snapshot, not live provider state; consult https://github.com/luahelenammc/Moon-Source/blob/main/docs/AGENTIC_CONTINUITY.md when freshness matters, or report uncertainty when retrieval is unavailable. See `references/PROVENANCE.json` for canonical source identities.
 
 ## Operating sequence
 

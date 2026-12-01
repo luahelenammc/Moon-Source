@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: zh-CN
 source: ../README.md
-source_sha256: b66d1b4617dfb442827fa1a068c92af6495840fb732489479309473b73aa57bb
+source_sha256: 677a77939ccf492898e182196cbd7052d3709b61ec20486ea364cb6657cda0f8
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -130,6 +130,7 @@ Moon Source 把上下文视为一个有组织的场域，而不是一堆文本�
 | 在具体执行界面中，通过状态、护栏和收据体现重复性程序 | [🛠️ Operational Devices](../docs/OPERATIONAL_DEVICES.md) |
 | 在可能时让执行保持有界、可诊断和可恢复 | [🛡️ Operational Reliability](../docs/OPERATIONAL_RELIABILITY.md) |
 | 使用可验证检查点和系统覆盖来恢复定期 AI 代理工作 | [🧭 Agentic Continuity](../docs/AGENTIC_CONTINUITY.md) |
+| 在现有代理组织之间协调受治理的代理集群 | [Federated Agentic Governance](../agentic/README.md) |
 | 将重复出现的失败转化为最小且经过验证的可复用机制 | [🏭 Failure to Capability — Failure Foundry](../docs/FAILURE_FOUNDRY.md) |
 
 要查看全部 16 项能力的**问题 → 第一步 → 可观察结果 → 使用边界**，请访问[按问题查找方法](../docs/PROBLEM_TO_METHOD.zh-CN.md)。各规范正文仍是权威来源。 [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) 是单独仓库维护的独立协议，不属于 Moon Source 能力。

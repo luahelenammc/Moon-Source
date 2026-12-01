@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: ru
 source: ../README.md
-source_sha256: b66d1b4617dfb442827fa1a068c92af6495840fb732489479309473b73aa57bb
+source_sha256: 677a77939ccf492898e182196cbd7052d3709b61ec20486ea364cb6657cda0f8
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -130,6 +130,7 @@ Moon Source рассматривает контекст как организо�
 | Оформить повторяющуюся процедуру на конкретной поверхности выполнения с состоянием, ограничителями и квитанциями | [🛠️ Operational Devices](../docs/OPERATIONAL_DEVICES.md) |
 | По возможности делать выполнение ограниченным, диагностируемым и восстановимым | [🛡️ Operational Reliability](../docs/OPERATIONAL_RELIABILITY.md) |
 | Возобновлять периодическую работу агентов с проверяемыми контрольными точками и системным охватом | [🧭 Agentic Continuity](../docs/AGENTIC_CONTINUITY.md) |
+| Координировать управляемый пул существующих агентных органов | [Federated Agentic Governance](../agentic/README.md) |
 | Превращать повторяющиеся сбои в минимальный проверенный механизм для повторного использования | [🏭 Failure to Capability — Failure Foundry](../docs/FAILURE_FOUNDRY.md) |
 
 Маршрут **проблема → первый шаг → наблюдаемый результат → ограничение** для всех 16 возможностей приведен в [руководстве по проблемам](../docs/PROBLEM_TO_METHOD.ru.md). Канонические документы остаются источниками правил. [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) — независимый протокол в отдельном репозитории, не входящий в состав возможностей Moon Source.

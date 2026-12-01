@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: es
 source: ../README.md
-source_sha256: b66d1b4617dfb442827fa1a068c92af6495840fb732489479309473b73aa57bb
+source_sha256: 677a77939ccf492898e182196cbd7052d3709b61ec20486ea364cb6657cda0f8
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -130,6 +130,7 @@ Una capacidad **portable** tiene una identidad semántica transportable; la **di
 | Materializar un procedimiento recurrente en una superficie de ejecución concreta con estado, protecciones y comprobantes | [🛠️ Operational Devices](../docs/OPERATIONAL_DEVICES.md) |
 | Mantener la ejecución acotada, diagnosticable y recuperable cuando sea posible | [🛡️ Operational Reliability](../docs/OPERATIONAL_RELIABILITY.md) |
 | Reanudar agentes periódicos con checkpoints verificables y cobertura sistemática | [🧭 Agentic Continuity](../docs/AGENTIC_CONTINUITY.md) |
+| Coordinar una flota gobernada entre órganos agentivos existentes | [Federated Agentic Governance](../agentic/README.md) |
 | Convertir un fallo recurrente en el mecanismo reutilizable más pequeño que haya sido validado | [🏭 Failure to Capability — Failure Foundry](../docs/FAILURE_FOUNDRY.md) |
 
 Para recorrer **problema → primer paso → resultado observable → límite** en las 16 capacidades, consulta la [guía basada en problemas](../docs/PROBLEM_TO_METHOD.es.md). Los cuerpos canónicos siguen gobernando cada método. [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) es un protocolo independiente, mantenido en su propio repositorio, y no forma parte de las capacidades de Moon Source.

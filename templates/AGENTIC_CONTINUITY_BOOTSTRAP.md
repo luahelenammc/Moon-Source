@@ -40,3 +40,7 @@
 ---
 
 > 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).
+
+## Optional multi-agent extension
+
+If this mandate truly spans multiple agents or runtimes, use the [Federated Agentic Governance entry point](../agentic/README.md) and [federation bootstrap](../agentic/FEDERATION_BOOTSTRAP.md). Keep one originating Control Root, stable agent IDs, source/workspace separation, authorized triggers and independent return readback. Do not add this layer to a single-run or standalone task.

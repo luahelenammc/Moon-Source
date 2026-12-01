@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "federated-agentic-governance",
+  "organ_id": "moon-source",
+  "version": "1.2",
+  "contract_versions": ["agentic-governance/1"],
+  "entrypoint": "agentic/README.md",
+  "exports": [
+    {
+      "id": "mission-envelope",
+      "path": "agentic/contracts/mission-envelope.schema.json",
+      "version": "1.0.0",
+      "sha256": "fbb3a4d9ed2fc226c7a5f5a84aa63152ad11003ff57da12f3884cfbaeffff1c7",
+      "authority": "moon-source"
+    },
+    {
+      "id": "agent-registry",
+      "path": "agentic/contracts/agent-registry.schema.json",
+      "version": "1.0.0",
+      "sha256": "f977f3a9b0c6215e817237b5cecd4d34ce8e7be308df8569c79cd0e9ec49157f",
+      "authority": "moon-source"
+    }
+  ],
+  "imports": [
+    {
+      "organ_id": "adaptive-orchestration-protocol",
+      "repo": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol",
+      "manifest_path": "agentic/federation.json",
+      "schema_path": "agentic/contracts/resource-grant.schema.json",
+      "version": "1.0.0",
+      "sha256": "34c991a338b444ee2df3eae98dff41c41a135dbc744d8f5c5ef0aaf656b00c61",
+      "authority": "read_only_reference"
+    }
+  ],
+  "optional_dependencies": [
+    {
+      "organ_id": "adaptive-orchestration-protocol",
+      "reason": "Routing and economic admission are AOP-owned; this Source organ remains usable standalone."
+    }
+  ],
+  "fallback": {
+    "peer_unavailable": "continue standalone and block only the dependent federation action",
+    "contract_incompatible": "retain checkpoints and report CONTRACT_INCOMPATIBLE",
+    "network_unavailable": "use local deterministic validation; do not fetch or execute peer code"
+  },
+  "canonical_source": {
+    "repository": "https://github.com/luahelenammc/Moon-Source",
+    "path": "docs/AGENTIC_CONTINUITY.md",
+    "version": "1.2"
+  },
+  "compatibility_status": "PARTIAL",
+  "compatibility_reason": "The AOP manifest and economic schema digest are referenced but not yet read back from AOP main; bilateral compatibility is staged, not confirmed.",
+  "claim_ceiling": "Public method and synthetic reference contracts only; not a hosted fleet runtime, automatic transport, verified provider integration, hard enforcement, savings, or longitudinal effectiveness."
+}
