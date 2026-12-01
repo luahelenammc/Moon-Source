@@ -3,6 +3,8 @@
 
 # Federated Agentic Governance
 
+**Successor candidate:** [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) is the new home proposed for fleet composition. This legacy route remains authoritative until coordinated cutover and retains Source-owned contracts afterward. No change to single-agent continuity, permissions, or existing contract IDs.
+
 **Shared project ID:** federated-agentic-governance · **Contract:** agentic-governance/1 · **Status:** published; observed release pair confirmed
 
 Federated Agentic Governance is a bounded public method for coordinating recoverable work across agents and execution runtimes. It joins two independent organs: **AOP / Agentic Orchestration** owns routing and economic admission; **Moon Source / Agentic Continuity** owns mandate-preserving state, the transport envelope, registry metadata, and return circulation. Neither organ becomes the other's dependency or authority.
