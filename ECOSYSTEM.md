@@ -31,6 +31,10 @@ Moon Source, AOP and Moon Agentic constitute the [Moon Source Governance Archite
 
 The [Moon Cortex Federation Atlas](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.md) maintains the shared discovery index and route-checking contract. This page is a local orientation surface, not a second registry or a copy of sibling methods.
 
+## From deliberation to authorized collective work
+
+Use PRISMA for adaptive perspectives and deliberative rounds; use AOP for proportional routing of actual work; use Moon Agentic when contextual collective formation or persistent coordination is needed. Moon Source preserves the governing source, provenance, mandate, permissions, checkpoint and accepted return. A deliberative recommendation is a candidate, not a grant or an instruction to mutate the source. See the [optional continuity route](agentic/README.md#optional-deliberation-and-collective-continuity). The reviewed PRISMA and Moon Agentic bridge candidates require accepted compatible peer readback. Standalone use remains intact.
+
 <!-- MOON-SOURCE-PUBLIC-STAMP -->
 
 ---

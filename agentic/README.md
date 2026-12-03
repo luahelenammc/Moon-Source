@@ -43,6 +43,14 @@ A valid JSON object proves only structural conformity. READY is not dispatch; AC
 
 The federation uses the existing [Cross-Source Mirror Sync Protocol](../docs/CROSS_SOURCE_MIRROR_PROTOCOL.md), not a second mirror doctrine. Links and manifests enable discovery; they do not provide authorization, automatic synchronization, or a live runtime.
 
+## Optional deliberation and collective continuity
+
+When PRISMA deliberation proposes investigation or action, retain its receipt as candidate evidence at the governing workspace, with an opaque reference, round/work correlation, source revision, decision status and unresolved claims. Do not duplicate private corpus in a receipt or extend the sovereign envelope or registry schema. The domain or authorized human owns the decision; the originating root separately resolves mandate, scope, authorization, acceptance and permitted source references. Only then use the existing mission envelope and an observed authorized transport.
+
+Moon Agentic may compose actual contextual teams; AOP selects the real execution topology, resource admission and convergence. A simulated role does not fill a required real execution slot. Preserve the last accepted checkpoint, idempotency, supersession, pause/retirement and independent readback. Return observed outcomes and remaining disagreement to the deliberative consumer only under existing authority. Reopen the affected claims rather than resetting accepted context. No delta, no eligible mission, blocked, missing evidence and unverified execution remain distinct.
+
+Use the [PRISMA canonical method](https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md), [Moon Agentic canonical method](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) and [AOP core](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/ADAPTIVE_ORCHESTRATION_PROTOCOL.md). Optional bridge candidates are under review ([PRISMA #5](https://github.com/luahelenammc/PRISMA/pull/5), [Moon Agentic #1](https://github.com/luahelenammc/Moon-Agentic/pull/1), [AOP #12](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/pull/12)); verify accepted peer versions, contract and authority before dependent use. A missing/incompatible peer holds only that dependency. Existing public compatibility packages remain pinned snapshots until accepted upstream readback and a separate verified projection update. No changes to agentic-governance/1 or its sovereign schemas, no live transport and no deployment claim.
+
 <!-- MOON-SOURCE-PUBLIC-STAMP -->
 
 ---
