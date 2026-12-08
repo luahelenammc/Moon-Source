@@ -4,6 +4,8 @@
 
 **Status:** public applied design guide within Moon Source's existing architecture. It is not a seventeenth registered capability, a standalone portable, an HTML framework, a renderer, an image-generation engine or evidence of universal platform support. Its **Visual Semantic Projection (VSP)** profile is a vendor-neutral passage contract and example, not a finalized API or an implementation of any proprietary interface. The [AI Kernel](../MOON_SOURCE_AI_KERNEL.md) routes to this guide when useful. [Operational Devices](OPERATIONAL_DEVICES.md) owns real executable device contracts; [Moon Source Language](../portables/msl/MOON_SOURCE_LANGUAGE.md) governs proportional document/packet form; [Adaptive Orchestration](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/ADAPTIVE_ORCHESTRATION_PROTOCOL.md) governs execution surfaces. None of these responsibilities becomes a new runtime merely because the reply is illustrated.
 
+For an optional applied repertoire of structured visual composition and task-matched morphologies, see [Moon Vector Cortex](https://github.com/luahelenammc/Moon-Cortex/tree/main/modules/moon-image-cortex/vector-cortex). It remains subordinate to the Moon Image Cortex Visual Director; this guide and MSL retain authority for VSP and semantic passage. The reference is on-demand and does not make either repository a required runtime for the other.
+
 ## The primary decision: what should become easier to see?
 
 Do not start with "Which widget can I build?" or "How can I put this into HTML?" Start with the user's **cognitive task**: what needs to be understood, distinguished, situated, remembered or acted upon? Select the lightest form that makes the essential relationship perceptible.

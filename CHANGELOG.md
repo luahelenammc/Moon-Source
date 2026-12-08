@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08 — Optional applied visual-composition reference
+
+- Link the existing conversation-native visual guide to Moon Vector Cortex as an optional applied repertoire for structured visual composition.
+- Preserve Moon Source VSP/MSL semantic authority, the single conversation-native visual guide, and the absence of a required Cortex runtime dependency.
+- Keep this a semantic reference; no Source capability, VSP schema, renderer, or skill is added.
+
 ## 2026-12-01 — Agentic Continuity 1.2: federated fleet method
 
 - Extend the existing continuity contract with a metadata-only registry, versioned transport envelope, selective return bus, optional accountability aggregation and per-agent configuration rollout/readback.
