@@ -423,4 +423,157 @@ Historical entries describe the repository state at their recorded date. The cur
 
 - Published **Be My Eyes — Contextual Scene Reading** as the canonical public method at `docs/BE_MY_EYES.md`.
 - Generalized the reusable function around scene reconstruction, observation versus inference, relational structure and power, plausible subtext, risk, opportunity, overread, likely reception and response-axis selection without importing private examples or identity-specific assumptions.
-- Added the independently readable **Be My Eyes 1.0-public** 
+- Added the independently readable **Be My Eyes 1.0-public** portable at `portables/be-my-eyes/BE_MY_EYES.md`, including forward and inverse/reception modes, compact/full outputs, drafting contract, anti-overread rules, high-stakes boundary and quality gate.
+- Added the deterministic `downloads/be-my-eyes-1.0-public.zip` package containing the exact canonical Markdown bytes and registered canonical SHA-256 `74f05f85f5e664530bec30283cc9bb0e9bfdc3786d55927fbbc821e76c7fb1e8`.
+- Routed the method and portable through the AI Kernel, README, download hub, public registries and Existing Implementations while preserving Preflight V2, Setup 3.0 and MSL 4.3; Chat–Work advanced to 4.3-public in the IDL promotion recorded above.
+- Preserved the claim ceiling: publication does not establish mind-reading, diagnosis, scientifically validated interpersonal prediction, guaranteed recipient reaction, external adoption or measured impact.
+
+## 2026-09-07 — Preflight V2 portable promotion
+
+- Promoted Preflight V2 from a repository component into a standalone public portable at `portables/preflight/PREFLIGHT_V2.md`.
+- Added explicit operating modes (`Preflight`, `Silent Preflight`, `Preflight only`, `Show reconstructed task`, `Deep Preflight`) while preserving the human-intent reconstruction core and consequence-triggered guardrails.
+- Added a deterministic `.zip` download package containing the exact canonical Markdown bytes, plus canonical SHA-256 identity and website mirror mapping in the portable registry.
+- Replaced the former `docs/PREFLIGHT.md` body with a lightweight succession pointer so the active tree keeps one semantic source while historical bodies remain recoverable through Git history.
+- Reconciled README, download hub, AI Kernel, Architecture, evidence, implementation map, public boundary, terminology and Setup routing without changing MSL 4.3, Setup 3.0 or Chat–Work V4.
+
+## 2026-09-07 — Preflight V2 human-intent rebase
+
+- Rebased [Preflight](docs/PREFLIGHT.md) to **Preflight V2 — Human Intent Reconstruction Before AI Execution**.
+- Moved the semantic center from equal-weight task governance to human-intent reconstruction: literal wording, intended meaning, desired outcome, examples, corrections, preservation requirements, negative constraints and consequential ambiguity.
+- Reclassified authority, provenance, freshness, risk, destination, mutation scope and readback as **conditional execution guardrails** that activate only when the reconstructed task materially requires them.
+- Added explicit protection against prompt-engineering homework, questionnaire reflex, example capture, correction flattening, telepathy theater, architecture takeover and guardrail inflation.
+- Reconciled README, Architecture, AI Kernel, Terminology, Evidence and Claims, Existing Implementations and both public component registries around the V2 contract.
+- Recorded Preflight component version `2.0` without creating a new portable family, changing Setup 3.0, changing MSL 4.3 or changing Chat–Work V4. Preflight V1 remains recoverable through Git history.
+
+## 2026-09-07 — Reliable Markdown downloads
+
+- Replaced user-facing raw Markdown download links with small ZIP packages that contain the exact canonical `.md` bytes, so browsers download the portable instead of opening it inline.
+
+## 2026-09-04 — Source Operations, promotion and legacy succession
+
+- Added [Source Operations](docs/SOURCE_OPERATIONS.md) as the public method surface for retrieve, process, metabolize and promote.
+- Defined the promotion gate, incubation/lifecycle dispositions, smallest sovereign destination, mandatory readback and no_delta_with_reason.
+- Added a reusable legacy-successor contract with timestamped preservation guidance, current-use redirection and Git-history-versus-explicit-archive rules.
+- Reconciled Architecture, AI Kernel, Source Hygiene, Connected Sources, Archive, Responsibility Map, Existing Implementations and registry routing without creating a new component or portable and while preserving the public-boundary and claim limits.
+
+## 2026-08-26 — Context receipts, loading discipline and stack legibility
+
+- Added lightweight, materiality-triggered Context Receipts to Operational Reliability so a consequential context path can remain inspectable without making every lookup ceremonial.
+- Separated source/data authority from instruction authority in Connected Sources, including a bounded failure mode for instruction-like retrieved content and a proportional Connector Preflight check.
+- Named the existing adaptive loading discipline as progressive disclosure / just-in-time context loading, governed by authority, freshness, permission, consequence and required coverage rather than relevance alone.
+- Added a high-visibility stack-positioning map and a deeper responsibility comparison around models, agent harnesses/runtimes, retrieval or RAG mechanisms and governed context.
+- Created no new component or portable, and preserved MSL 4.3, Setup 3.0, Chat–Work 2.0-public, portable bytes and the public/private boundary.
+
+## 2026-08-24 — Public applications, registry integrity and facade hardening
+
+- Added an explicitly hypothetical application-scenario gallery across health and care, public services, customer journeys, company operations, transparency and audit, people and learning, third-sector coordination, and living knowledge.
+- Reconciled the public component inventory with Git-derived creation dates, material-update dates, concise summaries and controlled lifecycle status; kept components distinct from portables.
+- Added deterministic public-component validation and a registry-backed recent-component digest for the central README.
+- Added contribution-template ergonomics, CI validation for registry/stamp/digest contracts and scheduled mirror-drift detection without automatic website mutation.
+- Reformed the public orientation surfaces while preserving evidence ceilings, public-boundary discipline, mixed licensing, MSL 4.3, Setup 3.0 and Chat–Work 2.0-public.
+
+## 2026-08-23 — Connected Sources
+
+- Added [Connected Sources](https://github.com/luahelenammc/Moon-Source/blob/900b5b2632730487f83b8ee74ecd08bb1e3499ca/portables/connected-sources/CONNECTED_SOURCES.md) as the public connector-aware context-operations component.
+- Defined the universal persistent-source-substrate requirement while positioning Google Drive as the ChatGPT document-source reference and GitHub as a complementary executable-source substrate.
+- Added public laws for authority, jurisdiction, freshness, targeted versus exhaustive retrieval, mutation authority, readback, provenance and cross-source reconciliation.
+- Integrated the component into README, Architecture, AI Kernel, Responsibility Map, Terminology, Existing Implementations, Evidence and Claims and Public Boundary.
+- Kept the component out of the portable registry, created no new portable, preserved MSL 4.3, Setup 3.0, existing licensing and the public/private boundary.
+- Bounded product-specific claims with an `as of 2026-08-23` official OpenAI documentation check.
+
+## 2026-08-23 — Open licensing ratified
+
+- Ratified an explicit mixed open licensing model for the public repository: Apache-2.0 for software, executable code, automation and technical implementation; CC-BY-4.0 for documentation, methods, public portables and knowledge artifacts.
+- Added standard license texts, a human-readable licensing route, `NOTICE`, `THIRD_PARTY_NOTICES.md`, `CITATION.cff`, REUSE/SPDX metadata and contribution guidance.
+- Kept Credits & Attribution Ops as the separate provenance, custody and lineage layer rather than turning it into legal boilerplate.
+- Added mandatory attribution where the applicable standard license makes it meaningful, with a recommended visible credit preserving Moon's human authorship and AI-assisted coauthorial process.
+- Added no custom license, non-commercial clause, copyleft restriction, share-alike requirement or trademark endorsement grant.
+- Kept the public/private boundary unchanged and kept MSL at 4.3.
+
+## 2026-08-23 — Preflight public promotion
+
+- Added [Preflight](docs/PREFLIGHT.md) as a first-class public Moon Source mechanism and one of its crown-jewel methods.
+- Reconciled the README, AI Kernel, Architecture, Terminology, public component registry, evidence map, public boundary and download hub around the general before-execution task-shaping contract.
+- Clarified that Setup 3.0's Adaptive Preflight is a specialization of the broader mechanism; Setup remains at 3.0.
+- Added public explanations of Preflight as task shaping, a self-prompt and a self-adjusting prompt, with explicit boundaries against hidden chain-of-thought and autonomous self-modification claims.
+- Kept MSL at 4.3 and did not create a separate Preflight portable family.
+
+## 2026-08-23 — Operational Devices and Reliability Layer
+
+- Added the public [Operational Devices](docs/OPERATIONAL_DEVICES.md) component for bounded embodiments of reusable procedures on concrete execution surfaces.
+- Added [Operational Reliability](docs/OPERATIONAL_RELIABILITY.md) with read-only-first diagnosis, Dependency Staircase, layered troubleshooting, change-of-error evidence, Safe Mutation Gate, Instrument Reliability, public failure domains, status contracts, receipts, idempotency and freshness gates.
+- Added the bounded [Failure to Capability — Failure Foundry](docs/FAILURE_FOUNDRY.md) projection for turning recurring failure into the smallest validated reusable mechanism without publishing protected promotion machinery.
+- Added the experimental synthetic [Browser Console Device reference](examples/browser-console-device/) with separate adapter, progressive loading, deduplication, fault isolation, same-origin enrichment, checkpointing and JSON/CSV receipts.
+- Integrated the new layer into the README, Architecture, AI Kernel, Field to Form, Responsibility Map, Terminology, Procedural Projection, Public Boundary, Evidence and Claims, Existing Implementations, Downloads and registry metadata.
+- Extended public stamps to JavaScript and HTML while preserving idempotency and structured JSON stamps.
+- Kept MSL at 4.3, left existing portables unchanged, kept the Browser Console Device outside the portable registry and kept the repository's mixed standard licensing model intact.
+
+## 2026-08-21 — Signal Calibration
+
+- Added the bounded public [Signal Calibration](docs/SIGNAL_CALIBRATION.md) component for qualitative reasoning from weak, convergent or ambiguous signals.
+- Added explicit protection against certainty inflation and epistemic sterilization, including the distinction between an established floor and a working read.
+- Added convergence/dependency checks, meaningful alternatives, consequence-sensitive evidence bars, update conditions and public QA.
+- Kept private thresholds, scoring and hidden calibration machinery outside the public boundary.
+- Kept MSL at 4.3; no portable or grammar-level version changed.
+
+## 2026-08-18 — Moon Source Setup 3.0
+
+- Promoted the public Setup from 2.0 to 3.0 through a coherent rewrite.
+- Replaced intake-first profile generation with adaptive preflight, inferred AI-use maturity and separate use-case routing.
+- Added standalone and repository-aware operation, with repository loading deferred to the public AI Kernel.
+- Added implicit capability routing so public components are invoked by need rather than by user knowledge or mere availability.
+- Made destination, privacy, existing material, calibration and update contracts part of the operating route.
+- Removed forced coupling between Setup version and user-artifact names or schemas.
+- Preserved standalone portability and the existing license and evidence limits.
+
+## 2026-08-16 — Public architecture baseline
+
+- Rebased the public disclosure around field-to-form context architecture.
+- Removed the synthetic proof-case requirement.
+- Established existing-evidence-only disclosure.
+- Canonicalized the public repository as luahelenammc/Moon-Source.
+- Migrated the three existing public portables into one public family.
+- Retained MSL 4.3 after a major-version audit: new capabilities belong primarily to jurisdiction, procedures, bridges and transport.
+- Added a public boundary, evidence classes, terminology and versioning contract.
+- Preserved the website as a convenience surface rather than a competing semantic source.
+- No repository-wide open-source license was ratified in this baseline.
+
+## 2026-08-17 — Post-launch hardening
+
+- Restored a compact public proof map while keeping the README oriented around concrete uses and deeper linked documentation.
+- Recorded the promoted production surface as the active website state and kept repository, portable, MSL and website versions distinct.
+- Repaired fragment-aware Markdown link validation and semantic portable metadata validation.
+- Added local repository validation and a separate scheduled/manual mirror-drift check to GitHub Actions.
+- Clarified public-boundary, attribution and reuse language without ratifying a repository-wide license.
+- Refreshed the Chat–Work product calibration against current official OpenAI documentation; the routing doctrine and MSL 4.3 decision remain unchanged.
+
+## 2026-08-17 — Credits and attribution operations
+
+- Added the bounded public [Credits & Attribution Ops Protocol](docs/CREDITS_ATTRIBUTION_OPS.md) as a Moon Source governance component.
+- Connected authorship, provenance, adaptation, permission scope, mirror identity and generated-output credit to the public architecture, procedural projection, source hygiene, registry and release routes.
+- Kept the protocol separate from licensing, legal permission, automatic rights resolution, adoption claims and private ingestion ledgers.
+- Repaired literal escaped line breaks introduced in the previous documentation integration.
+
+## 2026-08-17 — Repository-wide public stamps
+
+- Applied a compact Full ZIP distribution route and Credits & Attribution stamp across every tracked public text file in the repository.
+- Added an idempotent repository stamp applicator and a CI validator so future Markdown, Python, YAML and JSON components inherit the same public contract.
+- Preserved the permission boundary: public availability and attribution do not themselves grant reuse rights.
+- Required registered portable fingerprints to refresh whenever the stamp changes canonical bytes.
+
+## 2026-08-18 — Credits Ops recanonized as immaterial-asset protection
+
+- Reframed [Credits & Attribution Ops](docs/CREDITS_ATTRIBUTION_OPS.md) from a primarily provenance/credit operation into the Moon Source component for intellectual lineage, content custody and operational protection of immaterial material.
+- Added explicit protection against source laundering, authorship collapse, lineage amnesia, permission drift, derivative ambiguity, canonical identity loss, credit dilution, AI-mediated provenance laundering, composite opacity and disclosure-boundary erosion.
+- Added a two-axis model separating upstream relationship from custody dimensions, plus a minimum protection record, identity-evidence ladder, transformation inheritance, permission envelopes, disclosure boundaries and proportional protection profiles.
+- Added explicit AI-mediated lineage rules so generation does not silently erase material upstream provenance.
+- Preserved the claim ceiling: the component is an operational and evidentiary continuity layer, not a licence, legal rights resolver, proof of ownership or enforcement mechanism.
+- Updated README, public architecture, AI Kernel, terminology, evidence and public-boundary routes to present the expanded component consistently.
+- Kept `MOON_SOURCE_USE_AND_ATTRIBUTION.md` as repository/footer governance rather than a Moon Source component.
+- Removed duplicated artifact rows and escaped-line artifacts from `docs/EXISTING_IMPLEMENTATIONS.md` while updating its public evidence description.
+
+<!-- MOON-SOURCE-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).

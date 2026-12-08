@@ -270,4 +270,80 @@ A field may need one materialization or several. Common choices include:
 
 The materialization earns its existence by changing what the field can support. A new file that only repeats another file is not an architectural improvement.
 
-Not every explanation needs a new artifact or workflow. When the immediate need is **understanding in conversation**, a visually compose
+Not every explanation needs a new artifact or workflow. When the immediate need is **understanding in conversation**, a visually composed answer can be the smallest materialization: a didactic diagram, comparison, short illustrated flow, icon/color-guided grouping or labeled chart. Choose the form for explanatory value before considering interactive widgets, a dashboard, HTML source or a separate application. See [Conversation-native Visual Explanation](docs/CONVERSATION_NATIVE_VISUAL_EXPLANATION.md) for the subordinate design guidance; its optional applied companion, [Moon Vector Cortex](https://github.com/luahelenammc/Moon-Cortex/tree/main/modules/moon-image-cortex/vector-cortex), offers a deeper composition repertoire when needed. Do not promote either reference into a new architecture stage or capability.
+
+When one capability needs both structural responsibility and independent transport, keep one canonical semantic body and describe transport as a distribution role. Canonical placement follows architectural responsibility; standalone distribution neither creates a second registry identity nor requires a semantic twin.
+
+## 6. Operation and transport
+
+A materialization becomes useful when it can travel without losing its purpose, authority, limits or provenance.
+
+Transport may involve:
+
+- a supported standalone distribution;
+- a handoff with current state and next actions;
+- a packet with explicit scope and exclusions;
+- a bridge that translates without transferring semantic authority;
+- a workflow or runtime that performs a bounded operation.
+
+Transport is not the same as authority. A copy can carry context while the source of truth remains elsewhere.
+
+[Source Operations](docs/SOURCE_OPERATIONS.md) defines the public operation grammar for this layer: retrieve finds governing context; process transforms the working representation without default writeback; metabolize integrates an eligible delta into the current owner; promote generalizes a mature mechanism across jurisdictions. These are distinct operations, not a mandatory pipeline.
+
+When a reusable procedure needs concrete execution, keep the relationship explicit:
+
+```text
+procedure → operational device → concrete surface / runtime → action + receipt
+```
+
+The device embodies the procedure on a bounded surface; it does not become a source of authority, gain new privilege or prove that documentation alone is a runtime. A surface-specific adapter binds the generic device to the surface and carries its freshness and fragility assumptions.
+
+## 7. Feedback, hygiene, lineage, custody and archive
+
+For a bounded public operation, use [Source Hygiene](docs/SOURCE_HYGIENE.md) to distinguish retrieval problems from source-architecture problems. Use [Procedural Projection](docs/PROCEDURAL_PROJECTION.md) when feedback shows that a recurring method deserves a reusable procedure. Use [Credits & Attribution Ops](docs/CREDITS_ATTRIBUTION_OPS.md) when intellectual material needs a recoverable chain of custody across origin, authorship, canonical identity, transformation, permission, exposure, derivatives and evidence.
+
+A living architecture must account for change.
+
+The source governs; the ledger witnesses. The governing body answers what is current now; a history, checkpoint, changelog or ledger preserves how the state changed without becoming current policy merely because it is newer. Use [Source Operations](docs/SOURCE_OPERATIONS.md) for the mutation, lifecycle and legacy-successor contract that keeps this distinction operational.
+
+Feedback includes:
+
+- what changed;
+- which previous assertion was superseded;
+- what remains uncertain;
+- what needs review;
+- what belongs in active state;
+- what should be preserved as lineage;
+- which authorship, canonical identity, transformation history, permission scope and disclosure boundary must remain recoverable;
+- which descendants should remain connected to an upstream lineage;
+- what should be archived or retired.
+
+History matters, but history should not quietly govern the present. Active sources should remain legible; archives should preserve the past without impersonating current truth. Likewise, material that travels through copies, adaptations, models or public surfaces should not lose its identity merely because its container changed.
+
+## MSL as grammar
+
+Moon Source Language, or MSL, is the structural grammar used by the Moon Source work. MSL 5.2 makes semantic passage explicit while remaining adaptive and Markdown-native. It helps choose form from field pressure while preserving source authority, continuity, provenance, proportionality and active-state hygiene. Its additive Visual Semantic Projection law also governs how sourced meaning moves into visual forms without assigning those forms source authority or assuming that a renderer exists.
+
+MSL is not the whole architecture. It does not replace source jurisdiction, procedural skills, domain methods, bridges, runtime capacity or public-boundary judgment.
+
+## What this architecture is not
+
+Moon Source is not:
+
+- a prompt pack;
+- a single knowledge-base template;
+- an agent harness, RAG engine, orchestration framework, runtime or SDK;
+- a universal ontology;
+- a claim of external adoption;
+- a claim that more context is always better;
+- a guarantee that a standalone distribution includes every integration or implementation detail.
+
+## Claim ceiling
+
+This repository is a public reference architecture and a versioned home for public capabilities and their supported distributions. It does not by itself prove impact, adoption, product-market fit, universal validity or enterprise readiness.
+
+<!-- MOON-SOURCE-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).

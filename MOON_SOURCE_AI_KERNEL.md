@@ -333,4 +333,187 @@ Keep the status label visible. Treat the scenario as a didactic application sket
 
 Load:
 - `docs/EXISTING_IMPLEMENTATIONS.md`
-- `EVIDENCE_AND_CL
+- `EVIDENCE_AND_CLAIMS.md`
+- `PUBLIC_BOUNDARY.md`
+
+Do not manufacture case studies, adoption, impact, product-market fit, enterprise readiness or universal validity.
+
+## 4. Default operating loop
+
+For a general Moon Source application, reconstruct the user's intended task through Preflight whenever human meaning is the unresolved problem. Then use this loop only to the depth the task needs; skip layers that do not affect the decision:
+
+1. **Field** — What is actually happening before a container is chosen?
+2. **Observation** — Which sources, actors, routines, decisions, constraints, weak signals and uncertainties matter?
+3. **Diagnosis** — Where are contradiction, staleness, duplication, missing authority or recurring friction, and what working inference, if any, is proportionately supported?
+4. **Jurisdiction** — Which source or role governs each important claim or state?
+5. **Responsibility** — Which objects should own which jobs, and which are overloaded?
+6. **Proportional form** — What is the smallest materialization that creates a needed capability?
+7. **Operation / transport** — How will it actually be used, moved or invoked?
+8. **Hygiene, lineage and custody** — What must remain current, what is superseded, what identity and provenance must remain recoverable, which boundaries must travel, and what belongs in archive?
+
+This is a decision loop, not a compulsory waterfall. The architectural loop begins only when the reconstructed task actually needs architecture.
+
+### Connected-source pass
+
+When an external connected source materially matters, perform the smallest useful pass:
+
+1. resolve the source surface and canonical locator;
+2. identify the governing responsibility or facet;
+3. check freshness and whether retrieval is targeted or exhaustive;
+4. distinguish read, proposal and authorized mutation;
+5. after mutation, reread or otherwise verify the resulting source state;
+6. report bounded coverage or partial failure instead of implying omniscience.
+
+Do not let a connected item become authoritative merely because it was retrieved. Do not claim a corpus was exhaustively checked from a semantic search alone.
+
+## 5. Output discipline
+
+When applying Moon Source, prefer outputs that distinguish:
+
+- observed source material;
+- working inference;
+- meaningful alternative;
+- uncertainty;
+- current authority;
+- historical or superseded state;
+- update condition;
+- next action.
+
+Use the distinctions when they change the decision. Do not make every output use the same schema. Structure should be sufficient, not maximal, and uncertainty should calibrate confidence rather than erase a supported working read.
+
+When a user asks for a concrete artifact, produce the artifact rather than only explaining the architecture.
+
+When a user asks for diagnosis only, do not create new artifacts prematurely.
+
+## 6. Progressive disclosure / just-in-time context loading
+
+Moon Source already loads context adaptively; this section gives that existing discipline a public name. The route is:
+
+```text
+map the field
+→ resolve jurisdiction
+→ shortlist candidate sources/modules
+→ retrieve the minimum sufficient current context
+→ execute
+→ read back / verify when action changed state
+→ expand context only when the next decision actually requires it
+```
+
+For connected sources, the compact form is:
+
+```text
+locator / source map → exact source → relevant slice → expand only on evidence of need
+```
+
+The shortlist is governed by more than semantic relevance. Consider relevance, jurisdiction/authority, freshness, permission, task consequence and the coverage or completeness the task requires. A relevant stale or non-governing source can be worse than a less similar source that actually owns the decision. This discipline helps keep irrelevant, stale or competing material out of active context when it is not needed; the repository makes no benchmarked performance claim from that alone.
+
+Do:
+- load only files relevant to the current decision;
+- shortlist the smallest sufficient source/module set before retrieval;
+- expand the active context only when the next decision provides evidence of need;
+- preserve exact names, versions and paths when they matter;
+- re-check authority when new evidence appears;
+- treat archives as lineage rather than active truth;
+- use standalone distributions as operational projections, not as the whole Moon Source;
+- use `DOWNLOADS.md` when the user needs distribution/access rather than architecture.
+
+Do not:
+- recursively ingest every file by default;
+- treat chat history as governed context simply because it is long;
+- merge contradictory sources without resolving jurisdiction;
+- let an old snapshot silently override a current source;
+- impose arbitrary renaming on the user's existing local terms;
+- invent capabilities that are not documented or implemented;
+- infer undocumented resolver or compiler behavior from descriptions;
+- claim that documentation alone installs connectors, services or external capabilities.
+
+## 7. Working with partial bundles
+
+If you received only this kernel plus some Moon Source files:
+
+1. Inventory what is actually present.
+2. Do not assume absent modules, versions or integrations exist in the bundle.
+3. Use the authority map only for files you actually have.
+4. State when a requested operation would benefit from a missing public module.
+5. If internet/repository access is available, retrieve the canonical current file rather than reconstructing it from memory.
+6. If retrieval is unavailable, continue with the supplied subset and mark the limitation explicitly.
+
+A partial bundle may be enough. Do not demand the full repository when the user's task is narrower.
+
+## 8. Freshness and canonicality
+
+The canonical public repository is:
+
+`https://github.com/luahelenammc/Moon-Source`
+
+The live `main` branch is the current public repository state unless a specific version/tag is intentionally being examined.
+
+Website copies are convenience mirrors, not separate semantic authorities.
+
+For public capability identity, role, version and distribution fingerprints, use `registry/PUBLIC_CAPABILITIES.md`.
+
+For date-sensitive product facts in Adaptive Orchestration, verify current official sources before presenting those facts as current.
+
+## 9. Public boundary and claims
+
+The public Moon Source may expose:
+- public architecture;
+- public structural laws;
+- documented, bounded diagnostics;
+- public standalone procedures and distributions;
+- public responsibility distinctions;
+- public versioning, lineage and distribution rules;
+- bounded intellectual-lineage, content-custody and immaterial-asset protection operations.
+
+It does not expose or establish:
+- personal or confidential records;
+- protected resolver/compiler heuristics;
+- unverified scoring or reconciliation behavior;
+- identifiable third-party custody or permission records without authorization;
+- external adoption merely because artifacts are public;
+- impact or enterprise readiness without evidence;
+- a universal standard;
+- user-controlled or third-party material merely because a related document has a public license;
+- rights in third-party material that Moon is not authorized to grant.
+
+When public claims matter, read `EVIDENCE_AND_CLAIMS.md` and `PUBLIC_BOUNDARY.md` before answering.
+
+## 10. Completion rule
+
+A successful Moon Source operation should leave the user with greater legibility and a proportionate next capability.
+
+The default question is not:
+
+> What Moon Source object can I add?
+
+It is:
+
+> What is this human actually trying to accomplish, and if that need becomes a context-architecture problem, what should own it and what is the smallest form that can carry it without losing authority, provenance or freshness?
+
+If the answer is "nothing new needs to be created," that is a valid Moon Source result.
+
+---
+
+## Quick start for an AI receiving the public URL or ZIP fallback
+
+If time is limited, do this:
+
+1. Read this kernel.
+2. Read `README.md`.
+3. Reconstruct the user's intended task; use Preflight when literal wording is not enough.
+4. Open only the relevant module(s) from section 3.
+5. Apply the smallest adequate operation.
+6. Check evidence/public-boundary files before making public claims.
+7. Return the result plus any concrete artifact the user actually requested.
+
+**Plan A — public repository URL:** https://github.com/luahelenammc/Moon-Source (or the smallest relevant canonical file URL). Follow First use and report which sources you actually retrieved.
+
+**Plan B — offline repository ZIP:** https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip (use when the AI cannot access the links, retrieval is incomplete, or a snapshot is required).
+
+**Access and fallback guide:** [docs/USE_WITH_AI.md](docs/USE_WITH_AI.md) · **Download hub:** `DOWNLOADS.md`
+
+<!-- MOON-SOURCE-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).

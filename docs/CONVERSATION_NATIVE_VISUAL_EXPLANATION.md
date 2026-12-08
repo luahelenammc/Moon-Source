@@ -131,4 +131,43 @@ Record a target as available only after the relevant capability is verified. If 
 
 Before delivery, compare the projection with its source: check every important claim and relationship, evidence label, date or unit, uncertainty, reading order, alt text and link. For interactive work, operate each control and inspect its resulting state. A static preview can verify a static artifact; it cannot prove embedded interaction, persistence, native Chat rendering or an external deployment.
 
-Keep static Markdown as the canonical repository form. Route a real web interaction to an actual web su
+Keep static Markdown as the canonical repository form. Route a real web interaction to an actual web surface, and route an image request to the image renderer. This guide borrows observable principles of task-matched composition; it does not reproduce proprietary ChatGPT Intelligent UI internals.
+
+## Preflight and acceptance
+
+**Preflight (proportional, often silent):** identify the user's actual intent, the source facts, the relationship worth illustrating, the best visual morphology and the minimal degree of interaction. When "HTML" is used loosely, resolve whether the person means visual response, an embedded interactive application or a file. The preference shown by a user-selected positive/negative example should override generic dashboard styling when within the task's constraints.
+
+**Visual-first acceptance:**
+1. **Faithfulness:** the graphic preserves the source's relationships, categories, units and epistemic limits.
+2. **Explanatory gain:** the reader understands something faster, more accurately or more intuitively than through unstructured text alone.
+3. **Visual craft:** purposeful iconography, legible hierarchy, pleasing but functional contrast, grouping, spacing and restrained color semantics.
+4. **Didactic flow:** the sequence of attention matches how the subject should be learned or decided.
+5. **Portability and accessibility:** meaningful text fallback, adequate labels and mobile ordering; no core meaning encoded only in color.
+6. **Honest scope:** visually rich answers do not claim to be products, completed actions, real-time dashboards, image outputs or persistent records.
+7. **Interaction correctness, if applicable:** controls work, dependent outcomes update, and state/action boundaries remain explicit.
+
+**Progressive rendering check:** validate one illustrated block, then a small composition, then larger layouts if needed. For interactive elements, separately verify native control, state selection, embedded app when supported and composed behavior. A valid script or standalone HTML browser test is not proof of Chat rendering. If a large composition fails, reduce it to a minimal reproducer rather than assuming the platform lacks visuals or HTML entirely.
+
+**Success condition:** the output is first a better explanation. Interactivity is successful only when it adds the *next* useful operation.
+
+## Example request without a magic template
+
+> Explain [subject] visually inside this chat. Prioritize a didactic illustration with purposeful icons, color, hierarchy and clear relationships, not a mini-site, a dashboard or gratuitous controls. Preserve facts and uncertainties. Add interaction only when changing something makes the explanation genuinely better.
+
+When intent is already clear, the model should make this choice without requiring the user to recite a formula.
+
+## Evidence and provenance
+
+- Visual Semantic Projection is a source-backed, cross-medium extension of this existing applied guide. Its JSON-like envelope is illustrative, its fixture is synthetic, and neither implies external adoption or an actual native renderer.
+
+- [OpenAI · Intelligent UI in ChatGPT](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt): describes matching layout, visuals and interactivity to the user's question; examples include graphics, comparisons, diagrams and interactive experiences. Product-specific availability is time-sensitive.
+- [OpenAI · GPT-6 and Intelligent UI](https://openai.com/index/gpt-6-for-everyone/): source announcement and product context.
+- [Operational Devices](OPERATIONAL_DEVICES.md) retains the subordinate interactive instrument/device distinction. The current guide reclassifies the **primary** user need as didactic illustration rather than mini-tool construction.
+- Community lineage: u/Professional-Rest138, r/PromptEngineering, supplied excerpt dated 2026-10-18, suggested ten interactive task examples; u/Educational-View8524 suggested replan-after-progress. This is credited as an inspiration for the subordinate interaction branch, not as the origin or proof of Intelligent UI's visual-explanation capability.
+- The 2026-10-21 visual-first correction follows a user's comparison of attractive, didactic visual explanations against a superfluous checklist and an overbuilt page-like response. These examples calibrate design intent; they do not constitute a formal platform benchmark or permission to disclose private project data.
+
+<!-- MOON-SOURCE-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Source** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Source/blob/main/LICENSING.md) · [Use & attribution](https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md) · [Full source (.zip)](https://github.com/luahelenammc/Moon-Source/archive/refs/heads/main.zip) · Questions, suggestions, or proposals? Feel free to contact me at [LuaHelenaMMC@gmail.com](mailto:LuaHelenaMMC@gmail.com).
