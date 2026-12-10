@@ -8,7 +8,7 @@
     "project": "Moon Source",
     "use_and_attribution": "https://github.com/luahelenammc/Moon-Source/blob/main/MOON_SOURCE_USE_AND_ATTRIBUTION.md"
   },
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-10",
   "canonical_repository": "https://github.com/luahelenammc/Moon-Source",
   "capabilities": [
     {
@@ -509,8 +509,8 @@
       "freshness": "general public method; recheck when its canonical body changes",
       "function": "Define how governed context is retrieved, processed, metabolized within its jurisdiction or deliberately promoted across jurisdictions, with lifecycle, succession, lineage and readback rules",
       "id": "source-operations",
-      "last_material_update_on": "2026-09-04",
-      "last_material_update_summary": "Promoted a public source-operations and lifecycle method for retrieve, process, metabolize, promote, succession, readback and no-delta.",
+      "last_material_update_on": "2026-12-10",
+      "last_material_update_summary": "Clarified delegation of candidate assimilation and structural fit to their independent methods; mutation and promotion remain with Source Operations.",
       "license": "CC-BY-4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "professional_context_url": "https://www.luahelena.com.br/ia/?lang=en",
@@ -524,6 +524,64 @@
       "versioning_mode": "material_update_without_semantic_version",
       "discovery_family": "govern",
       "skill_archive_compression": "stored"
+    },
+    {
+      "architectural_role": "knowledge_assimilation_method",
+      "canonical_path": "docs/NECTAR_METABOLIZER.md",
+      "claim_ceiling": "Documented qualitative assimilation method; not a training algorithm, autonomous learner, permission grant, writer or measured adoption claim",
+      "creator": "Lua Helena Moon Martins Cardoso (Moon)",
+      "dependencies": [],
+      "distribution": {
+        "standalone": false
+      },
+      "freshness": "Recheck the current canonical method and receiving baseline before material integration.",
+      "function": "Extract evidence-aware transferable learning from encountered material or experience, compare with a current receiving baseline, preserve provenance and propose eligible deltas or no change",
+      "id": "nectar-metabolizer",
+      "last_material_update_on": "2026-12-10",
+      "last_material_update_summary": "Initial independent public method, first-use guidance, synthetic acceptance cases and Agent Skill projection.",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "professional_context_url": "https://www.luahelena.com.br/ia/?lang=en",
+      "public_created_on": "2026-12-10",
+      "public_surface_url": "https://www.luahelena.com.br/moonsource/?lang=en",
+      "status": "current",
+      "summary_title": "Nectar Metabolizer",
+      "surface_title": "Nectar Metabolizer — Moon Source component",
+      "title": "Nectar Metabolizer",
+      "version": "1.0",
+      "versioning_mode": "independent_public_capability_version",
+      "discovery_family": "govern",
+      "skill_archive_compression": "stored",
+      "skill_snapshot_scope": "canonical_only"
+    },
+    {
+      "architectural_role": "structural_fit_method",
+      "canonical_path": "docs/TETRIS_FIT.md",
+      "claim_ceiling": "Documented qualitative structural fit method; not automated matching software, personnel authority, autonomous restructuring or verified adoption",
+      "creator": "Lua Helena Moon Martins Cardoso (Moon)",
+      "dependencies": [],
+      "distribution": {
+        "standalone": false
+      },
+      "freshness": "Recheck the current canonical method and receiving baseline before material integration.",
+      "function": "Evaluate a candidate against the actual receiving responsibilities; choose direct placement, adaptation, merge, split, incubation, no change, rejection or block; identify board mismatch",
+      "id": "tetris-fit",
+      "last_material_update_on": "2026-12-10",
+      "last_material_update_summary": "Initial independent public method, first-use guidance, synthetic acceptance cases and Agent Skill projection.",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "professional_context_url": "https://www.luahelena.com.br/ia/?lang=en",
+      "public_created_on": "2026-12-10",
+      "public_surface_url": "https://www.luahelena.com.br/moonsource/?lang=en",
+      "status": "current",
+      "summary_title": "Tetris Fit",
+      "surface_title": "Tetris Fit — Moon Source component",
+      "title": "Tetris Fit",
+      "version": "1.0",
+      "versioning_mode": "independent_public_capability_version",
+      "discovery_family": "govern",
+      "skill_archive_compression": "stored",
+      "skill_snapshot_scope": "canonical_only"
     }
   ],
   "mirror_contract": {

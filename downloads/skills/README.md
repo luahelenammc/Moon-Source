@@ -23,6 +23,8 @@ The live canonical source remains the authority; check its freshness. Building a
 | Signal Calibration | [Download skill](moon-signal-calibration.zip) | [Source](../../docs/SIGNAL_CALIBRATION.md) |
 | Source Hygiene | [Download skill](moon-source-hygiene.zip) | [Source](../../docs/SOURCE_HYGIENE.md) |
 | Source Operations | [Download skill](moon-source-operations.zip) | [Source](../../docs/SOURCE_OPERATIONS.md) |
+| Nectar Metabolizer | [Download skill](moon-nectar-metabolizer.zip) | [Source](../../docs/NECTAR_METABOLIZER.md) |
+| Tetris Fit | [Download skill](moon-tetris-fit.zip) | [Source](../../docs/TETRIS_FIT.md) |
 
 Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion. Documentation is licensed under CC BY 4.0. These packages describe methods; they do not grant account access, prove external outcomes or establish runtime installation.
 

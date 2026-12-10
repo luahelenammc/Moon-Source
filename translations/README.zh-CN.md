@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: zh-CN
 source: ../README.md
-source_sha256: c0bf15165c97dd7400cdc70027afb4302826639325e01e0bebd9abbecc8a15b0
+source_sha256: ef6adc27705d90e74044f6eca478ab717506d1a89362f6c0a21c9aefac468f3a
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -112,6 +112,8 @@ Moon Source 把上下文视为一个有组织的场域，而不是一堆文本�
 |---|---|
 | 访问持续变化的来源，同时治理访问权、权限归属、时效性、修改和回读 | [🔗 Connected Sources](../docs/CONNECTED_SOURCES.md#first-use) |
 | 检索、处理、吸收或提升受治理的来源材料 | [🔄 Source Operations](../docs/SOURCE_OPERATIONS.md) |
+| 从材料或经验中提取知识，而非全量导入 | [🍯 Nectar Metabolizer](../docs/NECTAR_METABOLIZER.md) |
+| 为新内容找到最小且合理的结构归属 | [🧩 Tetris Fit](../docs/TETRIS_FIT.md) |
 | 诊断过期的权限归属、时效性问题、重复或矛盾，并找出对语料库最小且安全的修复 | [🧹 Source Hygiene](../docs/SOURCE_HYGIENE.md) |
 | 恢复语料库的语义拓扑，并修复继承而来的组织方式，而无需从头重建 | [🧵 Semantic Reweave](../docs/SEMANTIC_REWEAVE.md) |
 | 在不同来源和界面之间传递上下文，同时保留含义、出处和权限归属 | [🧱 Moon Source Language](../portables/msl/README.md) |
@@ -134,7 +136,7 @@ Moon Source 把上下文视为一个有组织的场域，而不是一堆文本�
 | 在现有代理组织之间协调受治理的代理集群 | [Federated Agentic Governance](../agentic/README.md) |
 | 将重复出现的失败转化为最小且经过验证的可复用机制 | [🏭 Failure to Capability — Failure Foundry](../docs/FAILURE_FOUNDRY.md) |
 
-要查看全部 16 项能力的**问题 → 第一步 → 可观察结果 → 使用边界**，请访问[按问题查找方法](../docs/PROBLEM_TO_METHOD.zh-CN.md)。各规范正文仍是权威来源。 [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) 是单独仓库维护的独立协议，不属于 Moon Source 能力。
+要查看全部 18 项能力的**问题 → 第一步 → 可观察结果 → 使用边界**，请访问[按问题查找方法](../docs/PROBLEM_TO_METHOD.zh-CN.md)。各规范正文仍是权威来源。 [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) 是单独仓库维护的独立协议，不属于 Moon Source 能力。
 
 ## 首次使用
 

@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: es
 source: ../README.md
-source_sha256: c0bf15165c97dd7400cdc70027afb4302826639325e01e0bebd9abbecc8a15b0
+source_sha256: ef6adc27705d90e74044f6eca478ab717506d1a89362f6c0a21c9aefac468f3a
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -112,6 +112,8 @@ Una capacidad **portable** tiene una identidad semántica transportable; la **di
 |---|---|
 | Acceder a fuentes vivas y mantener bajo gobierno el acceso, la autoridad, la vigencia, la modificación y la lectura de comprobación | [🔗 Connected Sources](../docs/CONNECTED_SOURCES.md#first-use) |
 | Recuperar, procesar, metabolizar o promover material de fuentes gobernadas | [🔄 Source Operations](../docs/SOURCE_OPERATIONS.md) |
+| Aprender de material o experiencia sin importarlo todo | [🍯 Nectar Metabolizer](../docs/NECTAR_METABOLIZER.md) |
+| Encontrar el menor destino estructural legítimo para una pieza nueva | [🧩 Tetris Fit](../docs/TETRIS_FIT.md) |
 | Diagnosticar autoridad obsoleta, problemas de vigencia, duplicación o contradicción y encontrar la reparación mínima y segura del corpus | [🧹 Source Hygiene](../docs/SOURCE_HYGIENE.md) |
 | Recuperar la topología semántica de un corpus y reparar su organización heredada sin reconstruirlo desde cero | [🧵 Semantic Reweave](../docs/SEMANTIC_REWEAVE.md) |
 | Llevar contexto entre fuentes y superficies sin perder significado, procedencia ni autoridad | [🧱 Moon Source Language](../portables/msl/README.md) |
@@ -134,7 +136,7 @@ Una capacidad **portable** tiene una identidad semántica transportable; la **di
 | Coordinar una flota gobernada entre órganos agentivos existentes | [Federated Agentic Governance](../agentic/README.md) |
 | Convertir un fallo recurrente en el mecanismo reutilizable más pequeño que haya sido validado | [🏭 Failure to Capability — Failure Foundry](../docs/FAILURE_FOUNDRY.md) |
 
-Para recorrer **problema → primer paso → resultado observable → límite** en las 16 capacidades, consulta la [guía basada en problemas](../docs/PROBLEM_TO_METHOD.es.md). Los cuerpos canónicos siguen gobernando cada método. [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) es un protocolo independiente, mantenido en su propio repositorio, y no forma parte de las capacidades de Moon Source.
+Para recorrer **problema → primer paso → resultado observable → límite** en las 18 capacidades, consulta la [guía basada en problemas](../docs/PROBLEM_TO_METHOD.es.md). Los cuerpos canónicos siguen gobernando cada método. [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) es un protocolo independiente, mantenido en su propio repositorio, y no forma parte de las capacidades de Moon Source.
 
 ## Primer uso
 

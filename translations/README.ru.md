@@ -4,7 +4,7 @@
 MOON-SOURCE-README-TRANSLATION
 locale: ru
 source: ../README.md
-source_sha256: c0bf15165c97dd7400cdc70027afb4302826639325e01e0bebd9abbecc8a15b0
+source_sha256: ef6adc27705d90e74044f6eca478ab717506d1a89362f6c0a21c9aefac468f3a
 contract: ../docs/README_TRANSLATIONS.md
 -->
 
@@ -112,6 +112,8 @@ Moon Source рассматривает контекст как организо�
 |---|---|
 | Работать с изменяющимися источниками и управлять доступом, полномочиями, актуальностью, изменениями и контрольным чтением | [🔗 Connected Sources](../docs/CONNECTED_SOURCES.md#first-use) |
 | Получать, обрабатывать, усваивать или продвигать материалы из управляемых источников | [🔄 Source Operations](../docs/SOURCE_OPERATIONS.md) |
+| Извлекать уроки из материала или опыта без полного импорта | [🍯 Nectar Metabolizer](../docs/NECTAR_METABOLIZER.md) |
+| Найти минимальное обоснованное место для нового элемента | [🧩 Tetris Fit](../docs/TETRIS_FIT.md) |
 | Выявлять устаревшие полномочия, проблемы актуальности, дублирование и противоречия, находя минимальный безопасный способ исправить корпус | [🧹 Source Hygiene](../docs/SOURCE_HYGIENE.md) |
 | Восстанавливать семантическую топологию корпуса и исправлять унаследованную организацию, не перестраивая все с нуля | [🧵 Semantic Reweave](../docs/SEMANTIC_REWEAVE.md) |
 | Передавать контекст между источниками и поверхностями, не теряя смысл, происхождение и полномочия | [🧱 Moon Source Language](../portables/msl/README.md) |
@@ -134,7 +136,7 @@ Moon Source рассматривает контекст как организо�
 | Координировать управляемый пул существующих агентных органов | [Federated Agentic Governance](../agentic/README.md) |
 | Превращать повторяющиеся сбои в минимальный проверенный механизм для повторного использования | [🏭 Failure to Capability — Failure Foundry](../docs/FAILURE_FOUNDRY.md) |
 
-Маршрут **проблема → первый шаг → наблюдаемый результат → ограничение** для всех 16 возможностей приведен в [руководстве по проблемам](../docs/PROBLEM_TO_METHOD.ru.md). Канонические документы остаются источниками правил. [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) — независимый протокол в отдельном репозитории, не входящий в состав возможностей Moon Source.
+Маршрут **проблема → первый шаг → наблюдаемый результат → ограничение** для всех 18 возможностей приведен в [руководстве по проблемам](../docs/PROBLEM_TO_METHOD.ru.md). Канонические документы остаются источниками правил. [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) — независимый протокол в отдельном репозитории, не входящий в состав возможностей Moon Source.
 
 ## Первое использование
 
