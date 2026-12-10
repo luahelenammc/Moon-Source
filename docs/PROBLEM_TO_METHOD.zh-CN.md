@@ -6,7 +6,7 @@
 
 🌐 **Language / Idioma:** [English](PROBLEM_TO_METHOD.md) · [Português](PROBLEM_TO_METHOD.pt-BR.md) · [Español](PROBLEM_TO_METHOD.es.md) · [简体中文](PROBLEM_TO_METHOD.zh-CN.md) · [Русский](PROBLEM_TO_METHOD.ru.md) · [Start Here](../START_HERE.md) · [Public capabilities](../registry/PUBLIC_CAPABILITIES.md)
 
-## 从 16 项现行公开能力中选择
+## 从 18 项现行公开能力中选择
 
 以下均为**虚构示例**，不代表真实客户、部署或经测量的效果。大多数问题只需要一个方法。
 
@@ -27,6 +27,8 @@
 | 项目文件相互矛盾，旧摘要却仍被当作最新资料。 | <!-- problem-route: source-hygiene --><a id="source-hygiene"></a>[Source Hygiene](SOURCE_HYGIENE.md) | 先检查过期权威、重复、矛盾与负责人。 | **检查:** 有责任归属和最小修复建议的限定诊断。 **边界:** 不提供自动修复所有知识库的能力。 |
 | 历史文件夹无法反映项目目前的职责。 | <!-- problem-route: semantic-reweave --><a id="semantic-reweave"></a>[Semantic Reweave](SEMANTIC_REWEAVE.md) | 暂时忽略文件夹名称，按含义、功能及权威重新分组。 | **检查:** 当前与潜在结构的比较，以及必要的调整。 **边界:** 新目录结构不一定更好，也不自动获得修改权。 |
 | 会议已更改决定，但不知该总结还是更新正式来源。 | <!-- problem-route: source-operations --><a id="source-operations"></a>[Source Operations](SOURCE_OPERATIONS.md) | 区分检索、处理、整合与提升为通用方法，并核查权限。 | **检查:** 工作解释、带回读验证的最小更新，或不修改的理由。 **边界:** 处理信息不等于自动写入；新想法并非已验证方法。 |
+| 一篇文章或一次实验可能改善现有方法。 | <!-- problem-route: nectar-metabolizer --><a id="nectar-metabolizer"></a>[Nectar Metabolizer](NECTAR_METABOLIZER.md) | 将证据和可迁移技术与当前来源比较。 | **检查:** 有来源的候选变更或无变更结论。 **边界:** 不自动写入或提高事实可信度。 |
+| 新规则或功能似乎属于多个现有职责。 | <!-- problem-route: tetris-fit --><a id="tetris-fit"></a>[Tetris Fit](TETRIS_FIT.md) | 检查内容及接收职责，比较直接纳入、调整、拆分或不变。 | **检查:** 有依据的归属或结构问题转介。 **边界:** 适配不代表授权。 |
 | 跨团队交接丢失了出处、例外情况及不确定性。 | <!-- problem-route: moon-source-language --><a id="moon-source-language"></a>[Moon Source Language](../portables/msl/MOON_SOURCE_LANGUAGE.md) | 明确接收方、权威来源、必须保留的意义和排除内容。 | **检查:** 有来源、断言边界和接收方回读的交接材料。 **边界:** 结构化材料不等于传递权限或执行交接。 |
 
 ### 组织工作与复用

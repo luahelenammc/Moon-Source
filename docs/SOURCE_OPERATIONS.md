@@ -66,7 +66,7 @@ Use Source Reflex when execution finds:
 - an ontology or runtime surface that does not match the source meant to govern;
 - an explicit correction or a conflict between current sources.
 
-Do not activate it for cosmetic preference, equivalent wording, immaterial noise or a new external fact when the current frame remains correct. External material enters through Nectar and reaches Source Reflex only when it evidences a frame mismatch.
+Do not activate it for cosmetic preference, equivalent wording, immaterial noise or a new external fact when the current frame remains correct. External material enters through [Nectar Metabolizer](NECTAR_METABOLIZER.md) and reaches Source Reflex only when it evidences a frame mismatch.
 
 ### Canonical receipt
 
@@ -95,7 +95,7 @@ When a reusable mechanism is prepared for a public surface, carry the mechanism 
 
 ### Composition boundary
 
-Project MRI remains responsible for broad system-health and drift inspection. Source Mutation Hygiene Gate controls write safety. Source Operations owns retrieve, process, metabolize, promote, lifecycle and no-delta decisions. Nectar owns external material, credit and provenance. Living State Reconciliation reconciles state after source and authority are resolved. Source Reflex routes among these owners; it is not a new content owner or a new standalone capability.
+Project MRI remains responsible for broad system-health and drift inspection. Source Mutation Hygiene Gate controls write safety. Source Operations owns retrieve, process, metabolize, promote, lifecycle and no-delta decisions. Nectar Metabolizer owns candidate knowledge assimilation and evidence-aware donor adaptation; Credits & Attribution Ops owns material custody and permissions. [Tetris Fit](TETRIS_FIT.md) owns candidate placement and identifies board mismatch for Semantic Reweave. Neither grants mutation authority. Living State Reconciliation reconciles state after source and authority are resolved. Source Reflex routes among these owners; it is not a new content owner or a new standalone capability.
 
 ### Synthetic acceptance cases
 

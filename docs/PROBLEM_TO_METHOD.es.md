@@ -6,7 +6,7 @@ Esta es una **guía de navegación**, no otra capacidad ni un registro alternati
 
 🌐 **Language / Idioma:** [English](PROBLEM_TO_METHOD.md) · [Português](PROBLEM_TO_METHOD.pt-BR.md) · [Español](PROBLEM_TO_METHOD.es.md) · [简体中文](PROBLEM_TO_METHOD.zh-CN.md) · [Русский](PROBLEM_TO_METHOD.ru.md) · [Start Here](../START_HERE.md) · [Public capabilities](../registry/PUBLIC_CAPABILITIES.md)
 
-## Elige entre las 16 capacidades públicas actuales
+## Elige entre las 18 capacidades públicas actuales
 
 Los casos son **ficticios**: no describen clientes reales, despliegues ni resultados medidos. Normalmente basta con un solo método.
 
@@ -27,6 +27,8 @@ Los casos son **ficticios**: no describen clientes reales, despliegues ni result
 | Archivos del proyecto discrepan y un resumen antiguo aún parece vigente. | <!-- problem-route: source-hygiene --><a id="source-hygiene"></a>[Source Hygiene](SOURCE_HYGIENE.md) | Audita autoridad obsoleta, duplicación, contradicciones y responsables. | **Comprueba:** Diagnóstico delimitado y corrección mínima propuesta con dueño. **Límite:** No repara automáticamente una base documental. |
 | Las carpetas antiguas ya no reflejan las responsabilidades del proyecto. | <!-- problem-route: semantic-reweave --><a id="semantic-reweave"></a>[Semantic Reweave](SEMANTIC_REWEAVE.md) | Ignora temporalmente los nombres de las carpetas y agrupa por función y sentido. | **Comprueba:** Comparación de estructura actual y latente, con cambios justificados. **Límite:** Reorganizar no significa mejorar ni autoriza cambios. |
 | Una reunión cambió una decisión: ¿resumirla o actualizar su fuente? | <!-- problem-route: source-operations --><a id="source-operations"></a>[Source Operations](SOURCE_OPERATIONS.md) | Distingue recuperar, procesar, metabolizar y promover; verifica permisos. | **Comprueba:** Interpretación de trabajo, actualización mínima con lectura posterior o ningún cambio. **Límite:** Procesar no significa escribir; novedad no equivale a método validado. |
+| Un artículo o experimento podría mejorar un método existente. | <!-- problem-route: nectar-metabolizer --><a id="nectar-metabolizer"></a>[Nectar Metabolizer](NECTAR_METABOLIZER.md) | Compara la evidencia y la técnica transferible con la fuente vigente. | **Comprueba:** Delta candidato o ausencia de delta con procedencia. **Límite:** No escribe ni valida hechos automáticamente. |
+| Una regla o función nueva parece corresponder a varios responsables. | <!-- problem-route: tetris-fit --><a id="tetris-fit"></a>[Tetris Fit](TETRIS_FIT.md) | Examina la pieza y las responsabilidades; prueba encaje, adaptación, división o ningún cambio. | **Comprueba:** Destino justificado o remisión de un problema estructural. **Límite:** Encaje no es autorización. |
 | Un traspaso entre equipos pierde referencias, excepciones e incertidumbre. | <!-- problem-route: moon-source-language --><a id="moon-source-language"></a>[Moon Source Language](../portables/msl/MOON_SOURCE_LANGUAGE.md) | Define destinatario, fuente de autoridad, significado que viaja y exclusiones. | **Comprueba:** Entrega acotada con procedencia, afirmaciones permitidas y verificación de lectura. **Límite:** Un documento estructurado no concede permisos ni ejecuta la entrega. |
 
 ### Organizar trabajo y reutilización

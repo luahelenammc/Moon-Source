@@ -102,6 +102,8 @@ A **portable** is a semantic type of capability; **standalone distribution** is 
 |---|---|
 | Reach living sources while keeping access, authority, freshness, mutation and readback governed | [🔗 Connected Sources](docs/CONNECTED_SOURCES.md#first-use) |
 | Retrieve, process, metabolize or promote governed source material | [🔄 Source Operations](docs/SOURCE_OPERATIONS.md) |
+| Learn from material or experience without importing it wholesale | [🍯 Nectar Metabolizer](docs/NECTAR_METABOLIZER.md) |
+| Find the smallest legitimate structural home for a new piece | [🧩 Tetris Fit](docs/TETRIS_FIT.md) |
 | Diagnose stale authority, freshness problems, duplication or contradiction and find the smallest safe corpus repair | [🧹 Source Hygiene](docs/SOURCE_HYGIENE.md) |
 | Recover a corpus's semantic topology and repair inherited organization without rebuilding it from scratch | [🧵 Semantic Reweave](docs/SEMANTIC_REWEAVE.md) |
 | Carry context across sources and surfaces without losing meaning, provenance or authority | [🧱 Moon Source Language](portables/msl/README.md) |
@@ -124,7 +126,7 @@ A **portable** is a semantic type of capability; **standalone distribution** is 
 | Coordinate a governed fleet across existing agentic organs | [Federated Agentic Governance](agentic/README.md) |
 | Turn recurring failure into the smallest validated reusable mechanism | [🏭 Failure to Capability — Failure Foundry](docs/FAILURE_FOUNDRY.md) |
 
-For the **problem → first move → observable result → stop line** route across all 16 capabilities, use the [problem-first guide](docs/PROBLEM_TO_METHOD.md). Canonical bodies still govern the actual methods. The independent [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) is maintained in its own repository and is not a Moon Source capability.
+For the **problem → first move → observable result → stop line** route across all 18 capabilities, use the [problem-first guide](docs/PROBLEM_TO_METHOD.md). Canonical bodies still govern the actual methods. The independent [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) is maintained in its own repository and is not a Moon Source capability.
 
 ## First use
 
@@ -203,7 +205,7 @@ flowchart LR
 
 These examples make the public material easier to inspect. Synthetic and fictional examples show a bounded illustration, not a report of adoption or measured results.
 
-- [Find the relevant method](docs/PROBLEM_TO_METHOD.md): sixteen registered problems mapped to the smallest useful action, result and boundary.
+- [Find the relevant method](docs/PROBLEM_TO_METHOD.md): eighteen registered problems mapped to the smallest useful action, result and boundary.
 - [Walk through a first context decision](examples/first-use-project-context.md): a fictional project with sources, a conflict and an inspectable check.
 - [Explore application scenarios](examples/application-scenarios/): hypothetical examples across projects, teams and services, not reports of adoption.
 - [Inspect bounded technical examples](examples/README.md): synthetic reference implementations with runnable tests where available, not finished products.

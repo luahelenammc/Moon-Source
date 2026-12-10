@@ -6,7 +6,7 @@
 
 ## Agent Skills
 
-Each public capability also has a separately installable Agent Skill package in [downloads/skills](downloads/skills/README.md). The skill packages contain a procedural entry point, source snapshot, provenance and license. They are separate from the existing documentation ZIPs below; installation depends on the receiving runtime. The public canonical document remains authoritative.
+Each public capability also has a separately installable Agent Skill package in [downloads/skills](downloads/skills/README.md). [Nectar Metabolizer](downloads/skills/moon-nectar-metabolizer.zip) and [Tetris Fit](downloads/skills/moon-tetris-fit.zip) can each be used independently as a skill or by reading their canonical bodies. The skill packages contain a procedural entry point, source snapshot, provenance and license. They are separate from the existing documentation ZIPs below; installation depends on the receiving runtime. The public canonical document remains authoritative.
 
 ## Full public Moon Source · ZIP fallback
 

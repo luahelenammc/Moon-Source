@@ -6,9 +6,9 @@ Esta é uma **rota de leitura**, não uma nova capacidade, um segundo registro o
 
 🌐 **Language / Idioma:** [English](PROBLEM_TO_METHOD.md) · [Português](PROBLEM_TO_METHOD.pt-BR.md) · [Español](PROBLEM_TO_METHOD.es.md) · [简体中文](PROBLEM_TO_METHOD.zh-CN.md) · [Русский](PROBLEM_TO_METHOD.ru.md) · [Primeiro contato](../START_HERE.md) · [Capacidades canônicas](../registry/PUBLIC_CAPABILITIES.md)
 
-## Escolha entre as 16 capacidades públicas atuais
+## Escolha entre as 18 capacidades públicas atuais
 
-As situações são exemplos fictícios, não casos de clientes nem alegações de resultado medido. Normalmente basta **um** método, não os dezesseis.
+As situações são exemplos fictícios, não casos de clientes nem alegações de resultado medido. Normalmente basta **um** método, não os dezoito.
 
 ### Entender pedidos e pessoas
 
@@ -27,6 +27,8 @@ As situações são exemplos fictícios, não casos de clientes nem alegações 
 | Arquivos do projeto divergem e um resumo antigo ainda parece atual. | <!-- problem-route: source-hygiene --><a id="source-hygiene"></a>[Source Hygiene](SOURCE_HYGIENE.md) | Audite autoridade vencida, duplicação, conflitos e responsáveis antes de editar. | **Confira:** Diagnóstico delimitado com correção mínima proposta e responsável. **Limite:** Não é reparo automático de corpus nem substitui revisão das fontes. |
 | Pastas antigas de um projeto longo já não correspondem às responsabilidades reais. | <!-- problem-route: semantic-reweave --><a id="semantic-reweave"></a>[Semantic Reweave](SEMANTIC_REWEAVE.md) | Ignore provisoriamente os nomes das pastas e reagrupe por sentido, função e autoridade. | **Confira:** Comparação entre topologia atual e latente, com apenas movimentos justificados. **Limite:** Um novo desenho de pastas não é automaticamente superior ou autorizado. |
 | Uma reunião mudou uma decisão, mas ninguém sabe se deve resumir ou atualizar a fonte. | <!-- problem-route: source-operations --><a id="source-operations"></a>[Source Operations](SOURCE_OPERATIONS.md) | Classifique como recuperar, processar, metabolizar ou promover; confira autoridade antes de alterar. | **Confira:** Interpretação de trabalho, patch mínimo com readback ou ausência justificada de escrita. **Limite:** Processar não grava silenciosamente; novidade não vira método público só por receber nome. |
+| Um artigo ou experimento pode melhorar um método existente. | <!-- problem-route: nectar-metabolizer --><a id="nectar-metabolizer"></a>[Nectar Metabolizer](NECTAR_METABOLIZER.md) | Compare evidência e técnica transferível com a fonte atual. | **Confira:** Delta candidato ou ausência de delta, com proveniência. **Limite:** Não grava nem valida fatos automaticamente. |
+| Uma regra ou função nova parece pertencer a vários órgãos. | <!-- problem-route: tetris-fit --><a id="tetris-fit"></a>[Tetris Fit](TETRIS_FIT.md) | Examine a peça e as responsabilidades existentes; teste encaixe, rotação, divisão ou ausência de mudança. | **Confira:** Destino justificado ou encaminhamento de problema estrutural. **Limite:** Encaixe não é autorização. |
 | Um handoff entre equipes perde fontes, exceções e incertezas. | <!-- problem-route: moon-source-language --><a id="moon-source-language"></a>[Moon Source Language](../portables/msl/MOON_SOURCE_LANGUAGE.md) | Defina destinatário, fonte governante, sentidos essenciais e exclusões. | **Confira:** Handoff delimitado com proveniência, limites de alegação e leitura pelo destinatário. **Limite:** Um pacote estruturado não transfere permissões nem executa o encaminhamento. |
 
 ### Organizar trabalho e reutilização

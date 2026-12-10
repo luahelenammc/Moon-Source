@@ -6,9 +6,9 @@ This is a **reader's route**, not a new capability, second registry or replaceme
 
 🌐 **Language / Idioma:** [English](PROBLEM_TO_METHOD.md) · [Português](PROBLEM_TO_METHOD.pt-BR.md) · [Español](PROBLEM_TO_METHOD.es.md) · [简体中文](PROBLEM_TO_METHOD.zh-CN.md) · [Русский](PROBLEM_TO_METHOD.ru.md) · [First-time guide](../START_HERE.md) · [Canonical capabilities](../registry/PUBLIC_CAPABILITIES.md)
 
-## Find a fit among the 16 current public capabilities
+## Find a fit among the 18 current public capabilities
 
-The situations are fictional examples, not real clients or claims of measured results. You usually need **one** method, not all sixteen.
+The situations are fictional examples, not real clients or claims of measured results. You usually need **one** method, not all eighteen.
 
 ### Understand requests and people
 
@@ -27,6 +27,8 @@ The situations are fictional examples, not real clients or claims of measured re
 | Several project files give different answers and an old summary still appears current. | <!-- problem-route: source-hygiene --><a id="source-hygiene"></a>[Source Hygiene](SOURCE_HYGIENE.md) | Audit stale authority, duplication, conflicting claims and missing owners before editing. | **Inspect:** A bounded diagnosis with the smallest proposed correction and its owner. **Limit:** It is not an automatic corpus repair or a substitute for source review. |
 | A long-running repository has folders inherited from earlier work that no longer match its responsibilities. | <!-- problem-route: semantic-reweave --><a id="semantic-reweave"></a>[Semantic Reweave](SEMANTIC_REWEAVE.md) | Temporarily ignore folder names and regroup content by meaning, function and governing authority. | **Inspect:** A proposed current/latent topology comparison and only the justified moves. **Limit:** A new folder structure is not automatically better or authorized. |
 | A meeting changed a real decision, but nobody knows whether to summarize it or update the source of truth. | <!-- problem-route: source-operations --><a id="source-operations"></a>[Source Operations](SOURCE_OPERATIONS.md) | Classify the operation as retrieve, process, metabolize or promote; seek authority before mutation. | **Inspect:** Either a working interpretation, a minimal sovereign patch with readback, or no change. **Limit:** Processing alone never silently writes; novel ideas do not become public methods by naming them. |
+| A useful article or experiment may improve a current method. | <!-- problem-route: nectar-metabolizer --><a id="nectar-metabolizer"></a>[Nectar Metabolizer](NECTAR_METABOLIZER.md) | Compare evidence and transferable technique with the current baseline. | **Inspect:** A candidate delta or no-delta with provenance. **Limit:** No automatic write or factual upgrade. |
+| A new rule or feature might belong to several existing owners. | <!-- problem-route: tetris-fit --><a id="tetris-fit"></a>[Tetris Fit](TETRIS_FIT.md) | Scan the piece and receiving responsibilities; test direct fit, rotation, split or no change. | **Inspect:** A justified destination or board-mismatch referral. **Limit:** Fit is not authorization. |
 | A project handoff between teams loses source references, exceptions and uncertainty. | <!-- problem-route: moon-source-language --><a id="moon-source-language"></a>[Moon Source Language](../portables/msl/MOON_SOURCE_LANGUAGE.md) | Specify the recipient, governing source, what meaning must travel and what must stay out. | **Inspect:** A bounded handoff with provenance, claims and a recipient-facing readback. **Limit:** A structured packet does not transfer permission or execute the handoff. |
 
 ### Organize work and reuse

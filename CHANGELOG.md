@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — Nectar Metabolizer and Tetris Fit
+
+- Promote two independent public methods (1.0): evidence-aware knowledge assimilation and structural placement. Preserve Source Operations mutation authority, Semantic Reweave topology repair and Credits & Attribution Ops custody.
+- Add first-use instructions, synthetic acceptance cases, Agent Skills, registry records and five-language problem routes. No autonomous learning runtime, new permission, or performance claim.
+
 ## 2026-12-08 — Optional applied visual-composition reference
 
 - Link the existing conversation-native visual guide to Moon Vector Cortex as an optional applied repertoire for structured visual composition.

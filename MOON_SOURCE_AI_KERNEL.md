@@ -32,6 +32,8 @@ Use each file for the responsibility it actually owns:
 - `docs/CONNECTED_SOURCES.md` — canonical Connected Sources structural crown jewel and 1.2 standalone distribution: substrate, source/data and instruction authority, jurisdiction, retrieval scope, consumer-scoped delivery, freshness, rehydratable offload, mutation authority and readback.
 - `docs/CONNECTED_SOURCES_CHATGPT_ADAPTER.md` — subordinate dated ChatGPT product/reference facts; load only when current product behavior is materially relevant.
 - `docs/SOURCE_OPERATIONS.md` — public source-operation grammar: retrieve, process, metabolize, promote, promotion gate, lifecycle, legacy succession, current-state versus history, smallest sovereign destination, readback and no-delta.
+- `docs/NECTAR_METABOLIZER.md` — evidence-aware knowledge assimilation, candidate deltas and no-delta.
+- `docs/TETRIS_FIT.md` — independent structural fit, placement, adaptation and board-mismatch diagnosis.
 - `docs/LIFECYCLE_WORKSPACE_ROUTER.md` — collaborative workspace routing: shared intake, explicit personal action queues, lifecycle projections, human review/validation stamps, source-of-record pointers, reversible migration, durable-file-layer handoffs and provider readback without conflating location with authorship, ownership or authority.
 - `ARCHITECTURE.md#field-to-form` — canonical public architecture and Field-to-Form diagnostic: decide what should exist before choosing a container or artifact type.
 - `docs/RESPONSIBILITY_MAP.md` — separating responsibilities, ownership, authority and transport between objects.
@@ -75,6 +77,8 @@ When two files appear to conflict, do not flatten them together. First ask wheth
 - Signal Calibration → `docs/SIGNAL_CALIBRATION.md`
 - Source Hygiene → `docs/SOURCE_HYGIENE.md`
 - Source Operations — Retrieve, Process, Metabolize and Promote → `docs/SOURCE_OPERATIONS.md`
+- Nectar Metabolizer → `docs/NECTAR_METABOLIZER.md`
+- Tetris Fit → `docs/TETRIS_FIT.md`
 - Connected Sources → `docs/CONNECTED_SOURCES.md`
 - Be My Eyes → `portables/be-my-eyes/BE_MY_EYES.md`
 - Adaptive Orchestration Protocol → [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/ADAPTIVE_ORCHESTRATION_PROTOCOL.md)
@@ -295,6 +299,10 @@ Also load:
 Use **retrieve** to locate current governing context without mutation. Use **process** to interpret or transform the working representation without default writeback. Use **metabolize** only when a real eligible delta belongs in a governed source, and use **promote** deliberately after abstraction, sanitization, public-duplication and lineage checks. Source Reflex may correct the active frame and identify an upstream candidate during active work when evidence is sufficient, but promotion remains deliberate, authority-bound and never automatic; use the public [Source Operations](docs/SOURCE_OPERATIONS.md#source-reflex) gate.
 
 Route current-use questions about superseded artifacts to their active successor. Keep legacy bodies available only for historical, provenance or recovery questions. Treat bridges, mirrors, snapshots and ledgers as non-authoritative for current state unless a governing source explicitly assigns them that facet.
+
+### If the user wants to learn from material or place a new responsibility
+
+Load `docs/NECTAR_METABOLIZER.md` for candidate learning from external, internal, cross-jurisdiction or intra-method evidence. Load `docs/TETRIS_FIT.md` for structural placement, including when a piece is already specified. Compose them only as needed; use Source Operations for authorized mutation and readback, Credits & Attribution Ops for custody, and Semantic Reweave if the board itself needs repair. No fit or extract grants write authority.
 
 ### If the user asks where ChatGPT work should run
 

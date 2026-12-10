@@ -288,7 +288,7 @@ Transport may involve:
 
 Transport is not the same as authority. A copy can carry context while the source of truth remains elsewhere.
 
-[Source Operations](docs/SOURCE_OPERATIONS.md) defines the public operation grammar for this layer: retrieve finds governing context; process transforms the working representation without default writeback; metabolize integrates an eligible delta into the current owner; promote generalizes a mature mechanism across jurisdictions. These are distinct operations, not a mandatory pipeline.
+[Source Operations](docs/SOURCE_OPERATIONS.md) defines the public operation grammar for this layer: retrieve finds governing context; process transforms the working representation without default writeback; metabolize integrates an eligible delta into the current owner; promote generalizes a mature mechanism across jurisdictions. These are distinct operations, not a mandatory pipeline. [Nectar Metabolizer](docs/NECTAR_METABOLIZER.md) extracts candidate learning; [Tetris Fit](docs/TETRIS_FIT.md) evaluates its structural home (and can be used independently). Source Operations retains mutation, promotion and readback authority.
 
 When a reusable procedure needs concrete execution, keep the relationship explicit:
 

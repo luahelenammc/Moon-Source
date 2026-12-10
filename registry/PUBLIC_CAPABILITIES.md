@@ -10,7 +10,7 @@ that is not required: Connected Sources is a structural component with a
 supported standalone distribution. The machine-readable contract is
 [registry/public-capabilities.json](public-capabilities.json), schema 2.0.
 If you recognize a practical problem but do not know the capability name, start with [Find the method for your problem](../docs/PROBLEM_TO_METHOD.md). Its own language navigation covers five localized guides, all pointing back to these canonical records rather than forming a second registry.
-The table below is a human-readable view of the same sixteen records. **Discovery family** is a navigational view only: it does not replace architectural responsibility, canonical authority, or standalone distribution. The four families (Understand, Govern, Organize, Execute) match the problem-first guides.
+The table below is a human-readable view of the same eighteen records. **Discovery family** is a navigational view only: it does not replace architectural responsibility, canonical authority, or standalone distribution. The four families (Understand, Govern, Organize, Execute) match the problem-first guides.
 
 The table's **Summary title** is the concise browsing label. The registry's semantic `title` remains stable in machine-readable metadata; individual README and canonical-body headings use `surface_title` to make the Moon Source role explicit without folding version into identity.
 
@@ -32,6 +32,8 @@ The table's **Summary title** is the concise browsing label. The registry's sema
 | signal-calibration | 🎚️ Signal Calibration | Understand | qualitative signal calibration | — | current | [SIGNAL_CALIBRATION.md](../docs/SIGNAL_CALIBRATION.md) | — |
 | source-hygiene | 🧹 Source Hygiene | Govern | source-hygiene method | — | current | [SOURCE_HYGIENE.md](../docs/SOURCE_HYGIENE.md) | — |
 | source-operations | 🔄 Source Operations | Govern | source-operations method | — | current | [SOURCE_OPERATIONS.md](../docs/SOURCE_OPERATIONS.md) | — |
+| nectar-metabolizer | 🍯 Nectar Metabolizer | Govern | knowledge assimilation method | 1.0 | current | [NECTAR_METABOLIZER.md](../docs/NECTAR_METABOLIZER.md) | — |
+| tetris-fit | 🧩 Tetris Fit | Govern | structural fit method | 1.0 | current | [TETRIS_FIT.md](../docs/TETRIS_FIT.md) | — |
 
 ## Related public body
 
